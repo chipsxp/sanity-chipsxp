@@ -14,6 +14,14 @@ Bugs encountered and their solutions. Keep entries brief. Add new entries at the
 
 ---
 
+### 2026-12-21 - Railway GitHub Auto-Deploys Being SKIPPED
+- **Issue**: Pushing to `main` created deployments with status `SKIPPED` (no build). Only `railway up` produced a real build.
+- **Root Cause**: Not definitively determined (no build was attempted — skipped pre-build; likely a watch-path / sleep interaction on the GitHub integration).
+- **Solution**: Used `railway up --detach --json --service sanity-chipsxp --environment production` to force a build+deploy from the local working tree. Deployment `296e5741` succeeded.
+- **Prevention**: If a push shows `SKIPPED`, use `railway up` to deploy. Investigate the service's GitHub watch paths / reconnect the repo source to restore auto-deploys.
+
+---
+
 ### 2026-12-21 - `next build` Fails on `article` Typed as `{}` (articles page)
 - **Issue**: Railway build failed: `app/articles/[slug]/page.tsx:37 Type error: Property 'title' does not exist on type '{}'`. Local `npx tsc --noEmit` passed (exit 0) — only `next build` failed because Next's generated `.next/types` produces a different/different-wider inference environment for `sanityFetch`.
 - **Root Cause**: `sanityFetch`'s generic inference from the inline `defineQuery` resolved `data` to `{}` under `next build`. The generated `ARTICLE_QUERY_RESULT` type existed in `sanity.types.ts` but was not applied to `data`.

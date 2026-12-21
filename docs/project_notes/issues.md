@@ -15,9 +15,10 @@ Track completed and in-progress work. Not a replacement for your ticket system �
 ---
 
 ### 2026-12-21 - Phase 0B: Restore site, fix schema/CORS/security, diagnose domain
-- **Status**: Completed (pending deploy of security fix)
-- **Description**: Diagnosed "CMS deleted / site down" incident. Root causes: (1) Sanity schema was never deployed → deployed it via CLI; (2) chipsxp.co is not registered — the live site is chipsxp.com and is healthy; (3) NEXT_PUBLIC_SANITY_API_READ_TOKEN leaked to browser → removed. Added chipsxp.co/.com CORS origins. Verified pre-existing content (home page, header, footer) is intact and published.
-- **Notes**: Committed ADRs 005–011, updated key_facts, bugs, issues. Pending: push `sanity/lib/live.ts` fix + docs to `main` to trigger Railway redeploy. GitHub OAuth provisioning deferred to next session.
+- **Status**: Completed
+- **Description**: Diagnosed "CMS deleted / site down" incident. Root causes: (1) Sanity schema was never deployed → deployed it via CLI (`npx sanity schema deploy`); (2) chipsxp.co is not registered — the live site is chipsxp.com and is healthy; (3) NEXT_PUBLIC_SANITY_API_READ_TOKEN leaked to browser → switched `live.ts` to server-only token + removed the Railway var.
+- **Deploy**: Railway deploy `296e5741` SUCCESS (via `railway up`; GitHub auto-deploys were SKIPPED). Build required explicit `PAGE_QUERY_RESULT`/`ARTICLE_QUERY_RESULT` typing to fix `next build` `{}`-inference errors. Verified: chipsxp.com returns 200 with real home content; no token in HTML.
+- **Notes**: Committed ADRs 005–012 + key_facts/bugs/issues. Added CORS origins chipsxp.co/.com. GitHub OAuth + Railway PostgreSQL (Phase 1) deferred to next session. Domain `.co` remains unregistered (user action to register + point to Cloudflare).
 - **URL**: https://chipsxp.com
 
 <!-- Add entries here as work is completed or started -->
