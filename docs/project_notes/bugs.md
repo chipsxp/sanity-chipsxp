@@ -14,6 +14,14 @@ Bugs encountered and their solutions. Keep entries brief. Add new entries at the
 
 ---
 
+### 2026-12-21 - `next build` Fails on `article` Typed as `{}` (articles page)
+- **Issue**: Railway build failed: `app/articles/[slug]/page.tsx:37 Type error: Property 'title' does not exist on type '{}'`. Local `npx tsc --noEmit` passed (exit 0) — only `next build` failed because Next's generated `.next/types` produces a different/different-wider inference environment for `sanityFetch`.
+- **Root Cause**: `sanityFetch`'s generic inference from the inline `defineQuery` resolved `data` to `{}` under `next build`. The generated `ARTICLE_QUERY_RESULT` type existed in `sanity.types.ts` but was not applied to `data`.
+- **Solution**: Imported `ARTICLE_QUERY_RESULT` from `@/sanity.types` and typed `const article = data as ARTICLE_QUERY_RESULT | null;`. Verified `npm run build` passes locally.
+- **Prevention**: When `sanityFetch` uses an inline query and `next build` type-checks differ from bare `tsc`, explicitly annotate result types from generated `*_RESULT` types. Always validate with a real `next build`, not just `tsc`.
+
+---
+
 ### 2026-12-21 - Sanity Schema Was Never Deployed (CMS "appears deleted")
 - **Issue**: Site/Studio seemed broken; CMS content "appeared deleted." A slug-conflict validation error ("slug.not-unique: home") surfaced when creating content.
 - **Root Cause**: The `production` dataset existed with all content intact, but **no schema had ever been deployed** to the Content Lake (`get_schema` returned `schema.not_deployed`). The local Studio files defined types, but the Content Lake had no deployed schema → Studio validation, TypeGen, and publish-time validation were broken. Content was NOT deleted.

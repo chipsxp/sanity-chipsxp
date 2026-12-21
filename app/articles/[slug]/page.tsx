@@ -1,5 +1,6 @@
 import { sanityFetch } from "@/sanity/lib/live";
 import { defineQuery } from "next-sanity";
+import type { ARTICLE_QUERY_RESULT } from "@/sanity.types";
 import { PortableTextRenderer } from "@/app/components/PortableTextRenderer";
 import { Container, Heading, Text, Box } from "@radix-ui/themes";
 
@@ -18,10 +19,14 @@ type Params = { slug: string };
 
 export default async function ArticlePage(props: { params: Promise<Params> }) {
   const params = await props.params;
-  const { data: article } = await sanityFetch({
+  const { data } = await sanityFetch({
     query: ARTICLE_QUERY,
     params: { slug: params.slug },
   });
+
+  // Explicitly type from generated types: `sanityFetch`'s generic inference can
+  // resolve to `{}` under `next build` type-checking, which fails `article.title`.
+  const article = data as ARTICLE_QUERY_RESULT | null;
 
   if (!article) {
     return (
