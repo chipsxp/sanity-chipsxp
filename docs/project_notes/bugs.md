@@ -14,6 +14,26 @@ Bugs encountered and their solutions. Keep entries brief. Add new entries at the
 
 ---
 
+### 2026-12-21 - Sanity Schema Was Never Deployed (CMS "appears deleted")
+- **Issue**: Site/Studio seemed broken; CMS content "appeared deleted." A slug-conflict validation error ("slug.not-unique: home") surfaced when creating content.
+- **Root Cause**: The `production` dataset existed with all content intact, but **no schema had ever been deployed** to the Content Lake (`get_schema` returned `schema.not_deployed`). The local Studio files defined types, but the Content Lake had no deployed schema → Studio validation, TypeGen, and publish-time validation were broken. Content was NOT deleted.
+- **Solution**: Ran `npx sanity schema deploy --workspace default` from the repo (Sanity CLI v7.2.3). Verified types (page, article, comment, siteHeader, siteFooter) now present via `get_schema`.
+- **Prevention**: After any schema change, run `npx sanity schema deploy`. Confirm with `get_schema` before assuming data loss. Never use the MCP `deploy_schema` tool while local Studio files are authoritative.
+
+### 2026-12-21 - chipsxp.co Returns NXDOMAIN (Domain Not Registered)
+- **Issue**: `https://chipsxp.co` unreachable ("No such host is known"); assumed a Cloudflare DNS record problem.
+- **Root Cause**: `chipsxp.co` is **not registered**. RDAP for `chipsxp.co` returns HTTP 404; NS query via 1.1.1.1 returns NXDOMAIN. Only `chipsxp.com` is registered (NameSilo) and delegated to Cloudflare. The working site is `https://chipsxp.com`.
+- **Solution**: None needed for `.com` (already works). To use `.co`: register it, set nameservers to Cloudflare (`andy.ns.cloudflare.com`, `rita.ns.cloudflare.com`), add the zone in Cloudflare, and add a proxied A/CNAME → Railway.
+- **Prevention**: Verify domain registration + delegation (`RDAP` / `nslookup -type=NS domain 1.1.1.1`) before debugging Cloudflare records.
+
+### 2026-12-21 - NEXT_PUBLIC_SANITY_API_READ_TOKEN Leaked to Browser
+- **Issue**: `sanity/lib/live.ts` referenced `NEXT_PUBLIC_SANITY_API_READ_TOKEN` as the `browserToken`; the Railway env var was set with the NEXT_PUBLIC_ prefix.
+- **Root Cause**: NEXT_PUBLIC_* vars are inlined into the client bundle at build time → the read token could be extracted from browser JS.
+- **Solution**: Switched `browserToken` to the server-only `SANITY_API_READ_TOKEN`; deleted `NEXT_PUBLIC_SANITY_API_READ_TOKEN` from Railway. (Redeploy required to rebuild without the inlined value.)
+- **Prevention**: Never prefix tokens/secrets with `NEXT_PUBLIC_`. Audit client bundles for Sanity tokens after changes.
+
+---
+
 ### 2026-06-19 - Next-Sanity Typegen Naming Mismatch
 - **Issue**: TypeScript error `has no exported member named 'PAGE_QUERYResult'` after running Sanity Typegen.
 - **Root Cause**: `sanity typegen` uses the exact casing of the query constant (e.g. `const PAGE_QUERY`). If the constant is all caps with an underscore, it generates `PAGE_QUERY_RESULT`, not `PAGE_QUERYResult`.

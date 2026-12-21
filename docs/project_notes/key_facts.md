@@ -5,10 +5,33 @@ Non-sensitive project configuration and frequently-needed reference information.
 
 ## Project Overview
 
-- **Stack**: Next.js 16 + Sanity v5
+- **Stack**: Next.js 16 + Sanity v6
 - **Studio**: Embedded inside the Next.js app at `/studio` (not a separate process)
 - **Sanity Studio Route**: `app/studio/[[...tool]]/page.tsx`
-- **Deployment target**: Vercel
+- **Deployment target**: **Railway** (was incorrectly noted as Vercel — corrected 2026-12-21)
+
+## Railway (Production)
+
+- **Project**: `sanity-chipsxp` (workspace `ChipsXP_Studio`, id `d7765732-6071-468b-af95-def6a1982f96`)
+- **Service**: `sanity-chipsxp` (id `bc509b62-dbd5-4031-9781-01bf384e6e86`)
+- **Environment**: `production`
+- **Repo/branch**: GitHub `chipsxp/sanity-chipsxp` @ `main` (auto-deploys on push)
+- **Public domain**: `https://chipsxp.com` (RAILWAY_PUBLIC_DOMAIN)
+- **Builder**: Railpack, Node 22, `next start`, app listens on port 8080
+- **Note**: `sleepApplication: true` on the service (idle sleep). Consider disabling for always-on availability.
+
+## Domains / DNS (Cloudflare)
+
+- `chipsxp.com` — **LIVE and working**; registered at NameSilo, delegated to Cloudflare (`andy.ns.cloudflare.com`, `rita.ns.cloudflare.com`), proxied to Railway. Serves the real home page.
+- `chipsxp.co` — **NOT REGISTERED** (RDAP 404, NXDOMAIN at the .co TLD). This is why "chipsxp.co" is unreachable; it is not a DNS-record problem — the domain does not exist. Register it and point nameservers to Cloudflare if the .co is required.
+
+## Sanity Project
+
+- **Project ID**: `21eemdwz` (org `oEgEuuPP4`, name `AI-Enterprise-Tools`)
+- **Dataset**: `production` (public ACL)
+- **Deployed schema**: deployed via `npx sanity schema deploy` (workspace `default`, schemaId `_.schemas.default`) on 2026-12-21
+- **CORS origins**: `http://localhost:3000`, `http://localhost:3333`, `https://chipsxp.co`, `https://chipsxp.com`
+- **Existing content**: home `page` (slug `home`, id `f2581e6e-...`), `home-holiday` page, siteHeader/siteFooter — all pre-existing and published.
 
 ## Local Development
 
@@ -23,13 +46,35 @@ Non-sensitive project configuration and frequently-needed reference information.
 
 ## Environment Variables
 
-Required in `.env.local` (never commit):
+Required in `.env.local` (never commit) and in Railway (production):
 
+**Public (safe to expose — inlined into browser bundle):**
 ```
-NEXT_PUBLIC_SANITY_PROJECT_ID=
-NEXT_PUBLIC_SANITY_DATASET=
+NEXT_PUBLIC_SANITY_PROJECT_ID=21eemdwz
+NEXT_PUBLIC_SANITY_DATASET=production
 NEXT_PUBLIC_SANITY_API_VERSION=   # optional, defaults to 2026-06-19
+NEXT_PUBLIC_SITE_URL=             # e.g. https://chipsxp.com (used by robots/sitemap)
 ```
+
+**Server-only (NEVER prefix with NEXT_PUBLIC_):**
+```
+SANITY_API_READ_TOKEN=            # viewer token for draft/preview reads only
+SANITY_API_WRITE_TOKEN=           # editor token for server-only writes (server actions / uploads)
+DATABASE_URL=                     # Railway PostgreSQL (Phase 1)
+BETTER_AUTH_SECRET=               # Better Auth (Phase 1)
+GITHUB_CLIENT_ID / GITHUB_CLIENT_SECRET   # GitHub OAuth (Phase 1)
+```
+
+**Security rule (ADR-012):** `NEXT_PUBLIC_SANITY_API_READ_TOKEN` was removed on 2026-12-21.
+`NEXT_PUBLIC_*` vars are inlined into the browser bundle → any token with that prefix leaks.
+`sanity/lib/live.ts` now passes the server-only `SANITY_API_READ_TOKEN` to `defineLive`
+(next-sanity shares it with the browser securely only when Draft Mode is active).
+
+## Image Upload Limits (ADR-010)
+
+- Max size: **10 MB** per image
+- Allowed types: JPEG, PNG, WebP, **SVG allowed** (must sanitize SVG server-side)
+- Validate actual file signature and dimensions server-side, not just extension/MIME
 
 ## Key Source Files
 
