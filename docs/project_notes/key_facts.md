@@ -16,6 +16,7 @@ Non-sensitive project configuration and frequently-needed reference information.
 - **Service**: `sanity-chipsxp` (id `bc509b62-dbd5-4031-9781-01bf384e6e86`)
 - **Environment**: `production`
 - **Repo/branch**: GitHub `chipsxp/sanity-chipsxp` @ `main` (auto-deploys on push)
+- **GitHub is the deploy source**: `source.checkSuites: false` set 2026-12-21 (was `true`, which caused pushes to be `SKIPPED` because the Playwright CI fails). Deploys are triggered by pushes to `main`. Do NOT rely on local `railway up` for normal deploys.
 - **Public domain**: `https://chipsxp.com` (RAILWAY_PUBLIC_DOMAIN)
 - **Builder**: Railpack, Node 22, `next start`, app listens on port 8080
 - **Note**: `sleepApplication: true` on the service (idle sleep). Consider disabling for always-on availability.

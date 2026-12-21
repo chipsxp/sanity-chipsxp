@@ -15,10 +15,10 @@ Bugs encountered and their solutions. Keep entries brief. Add new entries at the
 ---
 
 ### 2026-12-21 - Railway GitHub Auto-Deploys Being SKIPPED
-- **Issue**: Pushing to `main` created deployments with status `SKIPPED` (no build). Only `railway up` produced a real build.
-- **Root Cause**: Not definitively determined (no build was attempted — skipped pre-build; likely a watch-path / sleep interaction on the GitHub integration).
-- **Solution**: Used `railway up --detach --json --service sanity-chipsxp --environment production` to force a build+deploy from the local working tree. Deployment `296e5741` succeeded.
-- **Prevention**: If a push shows `SKIPPED`, use `railway up` to deploy. Investigate the service's GitHub watch paths / reconnect the repo source to restore auto-deploys.
+- **Issue**: Pushing to `main` created deployments with status `SKIPPED` (no build). `railway up` was needed to actually deploy.
+- **Root Cause**: Deployment metadata showed `"skippedReason": "CI check suite failed"`. The service had `source.checkSuites: true` ("Wait for CI") enabled, but the repo's only CI is `.github/workflows/playwright.yml`, which fails on every push — it runs `npm ci`, and `package-lock.json` was deliberately removed from git, so `npm ci` hard-fails immediately. Railway therefore skipped every GitHub-sourced deploy.
+- **Solution**: Disabled the gate: `railway environment edit --service-config sanity-chipsxp source.checkSuites false` (also settable via `railway environment edit --service-config <service> source.checkSuites false` or the dashboard). GitHub pushes now deploy directly from the repo.
+- **Prevention**: Keep Railway's deploy source = GitHub repo (not local `railway up`). If CI gating is desired later, first fix the Playwright workflow: use `npm install` (no lockfile), add a `npm run build` before `npx playwright test` (webServer runs `npm run start`), and remove the `slowMo: 5000` in `playwright.config.ts`. Otherwise leave `source.checkSuites` off.
 
 ---
 
