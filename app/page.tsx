@@ -1,5 +1,6 @@
 import { sanityFetch } from "@/sanity/lib/live";
 import { PAGE_QUERY } from "@/sanity/lib/queries";
+import type { PAGE_QUERY_RESULT } from "@/sanity.types";
 import { PageBuilder } from "./components/PageBuilder";
 import { Header } from "./components/Header";
 import { Footer } from "./components/Footer";
@@ -8,11 +9,13 @@ import { Metadata } from "next";
 import { urlFor } from "@/sanity/lib/image";
 
 export async function generateMetadata(): Promise<Metadata> {
-  const { data: page } = await sanityFetch({
+  const { data } = await sanityFetch({
     query: PAGE_QUERY,
     params: { slug: "home" },
     stega: false, // Critical: disable stega for metadata
   });
+  // Explicitly type from generated types (sanityFetch inference can degrade to `{}`).
+  const page = data as PAGE_QUERY_RESULT | null;
 
   if (!page) return {};
 
@@ -40,10 +43,11 @@ export async function generateMetadata(): Promise<Metadata> {
 
 export default async function HomePage() {
   // We fetch the document with slug 'home'
-  const { data: page } = await sanityFetch({
+  const { data } = await sanityFetch({
     query: PAGE_QUERY,
     params: { slug: "home" },
   });
+  const page = data as PAGE_QUERY_RESULT | null;
 
   if (!page) {
     return (
