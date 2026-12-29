@@ -6,15 +6,32 @@ on:
     branches: [ main, master ]
 jobs:
   test:
-    timeout-minutes: 60
+    timeout-minutes: 30
     runs-on: ubuntu-latest
+    env:
+      # Public, non-secret Sanity configuration (already documented in
+      # docs/project_notes/key_facts.md). sanity/env.ts throws at import when
+      # these are missing, which would break both `next build` (prerendering
+      # / and /studio) and the `next start` Playwright's webServer launches.
+      # SANITY_API_READ_TOKEN is deliberately absent: published reads need no
+      # token, and ADR-012 forbids handing tokens to non-server contexts.
+      NEXT_PUBLIC_SANITY_PROJECT_ID: 21eemdwz
+      NEXT_PUBLIC_SANITY_DATASET: production
+      NEXT_PUBLIC_SANITY_API_VERSION: '2026-06-19'
     steps:
     - uses: actions/checkout@v4
     - uses: actions/setup-node@v4
       with:
-        node-version: lts/*
+        # Matches the Railway production runtime.
+        node-version: 22
+        cache: npm
     - name: Install dependencies
       run: npm ci
+    - name: Build
+      # Required before the tests: playwright.config.ts webServer runs
+      # `npm run start` (next start), which aborts with
+      # "Could not find a production build in the '.next' directory".
+      run: npm run build
     - name: Install Playwright Browsers
       run: npx playwright install --with-deps
     - name: Run Playwright tests
