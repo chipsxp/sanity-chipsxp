@@ -14,6 +14,14 @@ Bugs encountered and their solutions. Keep entries brief. Add new entries at the
 
 ---
 
+### 2026-12-29 - Playwright CI Red on Every Push (missing build step, missing env vars)
+- **Issue**: Every push to `main` failed the Playwright suite in ~17s–2m. Because Railway's `source.checkSuites` had also regressed to `true`, the failed CI made Railway mark deploys `SKIPPED` — so the site silently stayed on the old build.
+- **Root Cause**: Three stacked problems. (1) `package-lock.json` was deliberately untracked, so `npm ci` failed instantly. (2) After the lockfile was re-tracked, `playwright.config.ts` `webServer` runs `npm run start`, but the workflow never built — `[WebServer] Error: Could not find a production build in the '.next' directory.` (3) `.env*` is gitignored and the workflow set no env, while `sanity/env.ts` throws at import when `NEXT_PUBLIC_SANITY_PROJECT_ID` / `NEXT_PUBLIC_SANITY_DATASET` are absent — so a build step alone would only have moved the failure earlier. `launchOptions.slowMo: 5000` also paused every action 5s in CI.
+- **Solution**: Committed the regenerated lockfile (pins sanity 7.1.0 / next 16.5.3), added job-level `env:` with the public non-secret Sanity vars, added an `npm run build` step, pinned Node 22, removed `slowMo`, made the reporter CI-safe, and restored `source.checkSuites=false` via `railway environment edit`. Verified locally: `npm run build` then `next start` served `/` and `/studio` with HTTP 200.
+- **Prevention**: Any Playwright/webServer setup needs build-before-start plus the env the app asserts on at import. After changing Railway service config, re-read it later — `checkSuites` silently reverted once. Prefer `checkSuites=false` plus a green CI signal until the suite is trusted.
+
+---
+
 ### 2026-12-29 - Two Unsynced Laptops Diverged; ADR Numbers Collided
 - **Issue**: The same repo was worked on from two laptops with no syncing. Laptop A (this machine) sat at the clone commit `d3dc2fd` with ~3,400 lines of uncommitted Dec 28-29 work, while laptop B pushed 5 commits to `origin/main` (Dec 21). Neither side could see the other's changes.
 - **Root Cause**: No commit discipline (a full day of work never committed) plus `package-lock.json` being gitignored, which let each machine resolve `^` ranges independently. Laptop B's `sanity/lib/live.ts` still had the pre-ADR-012 `NEXT_PUBLIC_SANITY_API_READ_TOKEN`; laptop B's build fixes used `| null`, which laptop A's ESLint rule forbids. Both laptops independently authored "ADR-005" and "ADR-006" for different decisions.
@@ -57,7 +65,7 @@ Bugs encountered and their solutions. Keep entries brief. Add new entries at the
 - **Issue**: Pushing to `main` created deployments with status `SKIPPED` (no build). `railway up` was needed to actually deploy.
 - **Root Cause**: Deployment metadata showed `"skippedReason": "CI check suite failed"`. The service had `source.checkSuites: true` ("Wait for CI") enabled, but the repo's only CI is `.github/workflows/playwright.yml`, which fails on every push — it runs `npm ci`, and `package-lock.json` was deliberately removed from git, so `npm ci` hard-fails immediately. Railway therefore skipped every GitHub-sourced deploy.
 - **Solution**: Disabled the gate: `railway environment edit --service-config sanity-chipsxp source.checkSuites false` (also settable via `railway environment edit --service-config <service> source.checkSuites false` or the dashboard). GitHub pushes now deploy directly from the repo.
-- **Prevention**: Keep Railway's deploy source = GitHub repo (not local `railway up`). If CI gating is desired later, first fix the Playwright workflow: use `npm install` (no lockfile), add a `npm run build` before `npx playwright test` (webServer runs `npm run start`), and remove the `slowMo: 5000` in `playwright.config.ts`. Otherwise leave `source.checkSuites` off.
+- **Prevention**: Keep Railway's deploy source = GitHub repo (not local `railway up`). If CI gating is desired later, first fix the Playwright workflow: ~~use `npm install` (no lockfile)~~ **(superseded 2026-12-29 — `package-lock.json` is tracked again, so `npm ci` is correct and must stay)**, add a `npm run build` before `npx playwright test` (webServer runs `npm run start`), and remove the `slowMo: 5000` in `playwright.config.ts`. Otherwise leave `source.checkSuites` off. → All three were done on 2026-12-29; see the CI entry above.
 
 ---
 

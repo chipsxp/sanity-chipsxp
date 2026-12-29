@@ -16,10 +16,21 @@ Non-sensitive project configuration and frequently-needed reference information.
 - **Service**: `sanity-chipsxp` (id `bc509b62-dbd5-4031-9781-01bf384e6e86`)
 - **Environment**: `production`
 - **Repo/branch**: GitHub `chipsxp/sanity-chipsxp` @ `main` (auto-deploys on push)
-- **GitHub is the deploy source**: `source.checkSuites: false` set 2026-12-21 (was `true`, which caused pushes to be `SKIPPED` because the Playwright CI fails). Deploys are triggered by pushes to `main`. Do NOT rely on local `railway up` for normal deploys.
+- **GitHub is the deploy source**: `source.checkSuites: false`. First set 2026-12-21, found **regressed to `true`** on 2026-12-29 (which `SKIPPED` deploy `b92ce75b`); restored to `false` the same day. Deploys are triggered by pushes to `main`. Do NOT rely on local `railway up` for normal deploys.
 - **Public domain**: `https://chipsxp.com` (RAILWAY_PUBLIC_DOMAIN)
 - **Builder**: Railpack, Node 22, `next start`, app listens on port 8080
 - **Note**: `sleepApplication: true` on the service (idle sleep). Consider disabling for always-on availability.
+
+## GitHub Actions (Playwright CI)
+
+- Workflow: `.github/workflows/playwright.yml`, triggered on push/PR to `main`/`master`.
+- **`package-lock.json` is tracked in git** (decision reversed 2026-12-29; it was removed in commit `083e348`). This is what makes `npm ci` work in CI and makes Railway's dependency install deterministic. Never re-add it to `.gitignore`.
+- The job **must** set the public Sanity env vars (`NEXT_PUBLIC_SANITY_PROJECT_ID`, `NEXT_PUBLIC_SANITY_DATASET`) and **must** run `npm run build` before `npx playwright test`:
+  - `sanity/env.ts` throws at import without those vars, which breaks prerendering.
+  - `playwright.config.ts` `webServer` runs `npm run start`, which fails without a `.next` build.
+- CI is currently a **signal, not a gate** (`checkSuites: false`). Do not assume a red run blocks the deploy.
+- Node pinned to `22` to match the Railway runtime.
+
 
 ## Domains / DNS (Cloudflare)
 
