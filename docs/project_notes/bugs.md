@@ -14,6 +14,14 @@ Bugs encountered and their solutions. Keep entries brief. Add new entries at the
 
 ---
 
+### 2026-12-29 - Two Unsynced Laptops Diverged; ADR Numbers Collided
+- **Issue**: The same repo was worked on from two laptops with no syncing. Laptop A (this machine) sat at the clone commit `d3dc2fd` with ~3,400 lines of uncommitted Dec 28-29 work, while laptop B pushed 5 commits to `origin/main` (Dec 21). Neither side could see the other's changes.
+- **Root Cause**: No commit discipline (a full day of work never committed) plus `package-lock.json` being gitignored, which let each machine resolve `^` ranges independently. Laptop B's `sanity/lib/live.ts` still had the pre-ADR-012 `NEXT_PUBLIC_SANITY_API_READ_TOKEN`; laptop B's build fixes used `| null`, which laptop A's ESLint rule forbids. Both laptops independently authored "ADR-005" and "ADR-006" for different decisions.
+- **Solution**: Safety-committed laptop A to `wip/laptop-a-dec29` + `git bundle` backup, fast-forwarded `main` to `origin/main`, then merged. Kept origin's `live.ts` security fix and the `*_QUERY_RESULT` casts; kept laptop A's dependency upgrade, TypeGen config, and new blocks. Renumbered laptop A's ADRs to ADR-013/ADR-014 (ADR-012 is referenced in code so origin's numbering was preserved) and updated all doc references. Changed the three `| null` casts to `| undefined` to satisfy ADR-013. Verified: eslint 0, `tsc --noEmit` 0, `next build` 6/6 routes.
+- **Prevention**: Commit at least daily and push a `wip/*` branch at the end of every session so GitHub is the backup. `git pull --rebase` before starting work on either machine. Added `.gitattributes` (`text=auto eol=lf`, explicit `binary`) to stop the cross-machine CRLF/UTF-16 corruption. Never assign an ADR number without checking the current max on `main`.
+
+---
+
 ### 2026-12-28 - Image Conversion Gotchas (next-sanity/image + strict-null feedback)
 - **Issue**: Converting blocks to `next-sanity/image` failed typecheck with TS2613 (no default export); project lint (11 errors) then flagged every `null` I had written.
 - **Root Cause**: `next-sanity@13.6.1` exports `Image` as a **named** export only; and this project bans `null` via eslint `no-restricted-syntax` (strict-typing policy since formalized in ADR-013) — I had used `T | null`, `return null`, `useRef<T | null>(null)`, plus a synchronous setState-in-effect pattern in SearchBlock.

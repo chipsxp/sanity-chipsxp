@@ -15,7 +15,8 @@ export async function generateMetadata(): Promise<Metadata> {
     stega: false, // Critical: disable stega for metadata
   });
   // Explicitly type from generated types (sanityFetch inference can degrade to `{}`).
-  const page = data as PAGE_QUERY_RESULT | null;
+  // `undefined` not `null` per ADR-013; the falsy guard below covers both at runtime.
+  const page = data as PAGE_QUERY_RESULT | undefined;
 
   if (!page) return {};
 
@@ -49,7 +50,8 @@ export default async function HomePage() {
     params: { slug: "home" },
     stega: false,
   });
-  const page = data as PAGE_QUERY_RESULT | null;
+  // Explicit cast keeps `next build` from degrading `data` to `{}` (see bugs.md 2026-12-21).
+  const page = data as PAGE_QUERY_RESULT | undefined;
 
   if (!page) {
     return (

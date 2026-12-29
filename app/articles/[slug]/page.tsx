@@ -27,7 +27,8 @@ export default async function ArticlePage(props: { params: Promise<Params> }) {
 
   // Explicitly type from generated types: `sanityFetch`'s generic inference can
   // resolve to `{}` under `next build` type-checking, which fails `article.title`.
-  const article = data as ARTICLE_QUERY_RESULT | null;
+  // `undefined` not `null` per ADR-013; the falsy guard below covers both at runtime.
+  const article = data as ARTICLE_QUERY_RESULT | undefined;
 
   if (!article) {
     return (
