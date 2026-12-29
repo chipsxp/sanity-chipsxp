@@ -1,5 +1,5 @@
 import { Heading, Text, Container, Card, Inset } from "@radix-ui/themes";
-import { urlFor } from "@/sanity/lib/image";
+import { Image } from "next-sanity/image";
 import { PAGE_QUERY_RESULT } from "@/sanity.types";
 
 export type FeaturesBlockData = Extract<
@@ -8,24 +8,46 @@ export type FeaturesBlockData = Extract<
 >;
 
 export function FeaturesBlock({ data }: { data: FeaturesBlockData }) {
-  const imageUrl = data.featureImage?.asset ? urlFor(data.featureImage).url() : undefined;
+  const image = data.featureImage;
+
+  const imageEl = image?.asset ? (
+    <div
+      style={{
+        position: "relative",
+        width: "100%",
+        height: 300,
+        backgroundColor: "var(--gray-5)",
+      }}
+    >
+      <Image
+        src={image}
+        alt={image.alt || ""}
+        fill
+        sizes="(max-width: 768px) 100vw, 720px"
+        style={{ objectFit: "cover" }}
+        placeholder="blur"
+      />
+    </div>
+  ) : undefined;
 
   return (
     <Container size="3" py="7">
       <Card size="4">
-        {imageUrl && (
+        {imageEl && (
           <Inset clip="padding-box" side="top" pb="current">
-            <img
-              src={imageUrl}
-              alt={data.featureImage?.alt || "Feature image"}
-              style={{
-                display: "block",
-                objectFit: "cover",
-                width: "100%",
-                height: 300,
-                backgroundColor: "var(--gray-5)",
-              }}
-            />
+            {image?.link ? (
+              <a
+                href={image.link}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={image.alt || "Open link"}
+                style={{ display: "block" }}
+              >
+                {imageEl}
+              </a>
+            ) : (
+              imageEl
+            )}
           </Inset>
         )}
         <Heading size="6" mb="2">

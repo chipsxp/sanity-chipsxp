@@ -5,7 +5,7 @@ Non-sensitive project configuration and frequently-needed reference information.
 
 ## Project Overview
 
-- **Stack**: Next.js 16 + Sanity v5
+- **Stack**: Next.js 16.5 + Sanity v7 (embedded Studio), React 19.3.1, next-sanity 13.6
 - **Studio**: Embedded inside the Next.js app at `/studio` (not a separate process)
 - **Sanity Studio Route**: `app/studio/[[...tool]]/page.tsx`
 - **Deployment target**: Vercel
@@ -58,4 +58,7 @@ NEXT_PUBLIC_SANITY_API_VERSION=   # optional, defaults to 2026-06-19
 ## Important Notes
 
 - **Next.js 16 has breaking changes** — read `node_modules/next/dist/docs/` before writing Next.js code
-- Sanity v5 API — check `mcp__Sanity__read_docs` or Sanity MCP tools before writing Sanity-specific code
+- **Strict typing rules (ADR-005)**: no `null` and no `any` in hand-written code — use `undefined`/`<></>`; enforced by eslint `no-restricted-syntax`
+- **Images (ADR-006)**: render via `{ Image } from "next-sanity/image"` (named import); no raw `<img>`; `priority` is deprecated in Next 16 → `preload`
+- Sanity v7 API — check the sanity-best-practices skill or Sanity docs before writing Sanity-specific code
+- Sanity has NO default admin login — Studio sign-in uses sanity.io accounts; admin = project owner/membership (see docs/project_notes/bugs.md for the 2026-12-28 upgrade history: next 16.5.3, sanity 7.1.0, single @sanity/client 8.18.0)

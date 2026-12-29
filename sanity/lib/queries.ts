@@ -1,5 +1,33 @@
 import { defineQuery } from 'next-sanity'
 
+export const ARTICLES_QUERY = defineQuery(`
+  *[_type == "article" && defined(slug.current)] | order(publishedAt desc)[0...$limit] {
+    _id,
+    title,
+    slug,
+    excerpt,
+    publishedAt,
+    coverImage {
+      ...,
+      asset->
+    }
+  }
+`)
+
+export const SEARCH_QUERY = defineQuery(`
+  *[_type == "article" && (
+    title match $q + "*" ||
+    excerpt match $q + "*" ||
+    body[] match $q + "*"
+  )] | order(publishedAt desc)[0...8] {
+    _id,
+    title,
+    slug,
+    excerpt,
+    publishedAt
+  }
+`)
+
 export const PAGE_QUERY = defineQuery(`
   *[_type == "page" && slug.current == $slug][0] {
     ...,

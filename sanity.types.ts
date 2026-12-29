@@ -376,6 +376,44 @@ export type TwoColumnLayout = {
   >;
 };
 
+export type SanityReleaseMetadata = {
+  _type: "sanity.releaseMetadata";
+  title?: string;
+  description?: string;
+  releaseType?: "asap" | "scheduled" | "undecided";
+  intendedPublishAt?: string;
+  cardinality?: "many" | "one";
+};
+
+export type SystemRelease = {
+  _id: string;
+  _type: "system.release";
+  _createdAt: string;
+  _updatedAt: string;
+  _rev: string;
+  name?: string;
+  state?:
+    | "active"
+    | "archiving"
+    | "unarchiving"
+    | "archived"
+    | "published"
+    | "publishing"
+    | "scheduled"
+    | "scheduling";
+  error?: {
+    message?: string;
+  };
+  publishAt?: string;
+  publishedAt?: string;
+  metadata?: SanityReleaseMetadata;
+  finalDocumentStates?: Array<{
+    id?: string;
+    _key: string;
+  }>;
+  userId?: string;
+};
+
 export type RgbaColor = {
   _type: "rgbaColor";
   r?: number;
@@ -524,6 +562,8 @@ export type AllSanitySchemaTypes =
   | FaqBlock
   | AdvertisingBlock
   | TwoColumnLayout
+  | SanityReleaseMetadata
+  | SystemRelease
   | RgbaColor
   | HsvaColor
   | HslaColor
@@ -546,6 +586,63 @@ export type ARTICLE_QUERY_RESULT = {
   excerpt: string | null;
   body: PortableText | null;
 } | null;
+
+// Source: sanity/lib/queries.ts
+// Variable: ARTICLES_QUERY
+// Query: *[_type == "article" && defined(slug.current)] | order(publishedAt desc)[0...$limit] {    _id,    title,    slug,    excerpt,    publishedAt,    coverImage {      ...,      asset->    }  }
+export type ARTICLES_QUERY_RESULT = Array<{
+  _id: string;
+  title: string | null;
+  slug: {
+    _type: "slug";
+    current: string;
+    source?: string;
+  };
+  excerpt: string | null;
+  publishedAt: string | null;
+  coverImage: {
+    _type: "accessibleImage";
+    asset: {
+      _id: string;
+      _type: "sanity.imageAsset";
+      _createdAt: string;
+      _updatedAt: string;
+      _rev: string;
+      originalFilename?: string;
+      label?: string;
+      title?: string;
+      description?: string;
+      altText?: string;
+      sha1hash?: string;
+      extension?: string;
+      mimeType?: string;
+      size?: number;
+      assetId?: string;
+      uploadId?: string;
+      path?: string;
+      url?: string;
+      metadata?: SanityImageMetadata;
+      source?: SanityAssetSourceData;
+    } | null;
+    media?: unknown;
+    hotspot?: SanityImageHotspot;
+    crop?: SanityImageCrop;
+    alt?: string;
+    ariaLabel?: string;
+    link?: string;
+  } | null;
+}>;
+
+// Source: sanity/lib/queries.ts
+// Variable: SEARCH_QUERY
+// Query: *[_type == "article" && (    title match $q + "*" ||    excerpt match $q + "*" ||    body[] match $q + "*"  )] | order(publishedAt desc)[0...8] {    _id,    title,    slug,    excerpt,    publishedAt  }
+export type SEARCH_QUERY_RESULT = Array<{
+  _id: string;
+  title: string | null;
+  slug: Slug | null;
+  excerpt: string | null;
+  publishedAt: string | null;
+}>;
 
 // Source: sanity/lib/queries.ts
 // Variable: PAGE_QUERY
@@ -1330,10 +1427,15 @@ export type PAGE_QUERY_RESULT = {
 } | null;
 
 // Query TypeMap
-import "@sanity/client";
-declare module "@sanity/client" {
+declare global {
   interface SanityQueries {
     '\n  *[_type == "article" && slug.current == $slug][0] {\n    title,\n    authorName,\n    publishedAt,\n    excerpt,\n    body\n  }\n': ARTICLE_QUERY_RESULT;
+    '\n  *[_type == "article" && defined(slug.current)] | order(publishedAt desc)[0...$limit] {\n    _id,\n    title,\n    slug,\n    excerpt,\n    publishedAt,\n    coverImage {\n      ...,\n      asset->\n    }\n  }\n': ARTICLES_QUERY_RESULT;
+    '\n  *[_type == "article" && (\n    title match $q + "*" ||\n    excerpt match $q + "*" ||\n    body[] match $q + "*"\n  )] | order(publishedAt desc)[0...8] {\n    _id,\n    title,\n    slug,\n    excerpt,\n    publishedAt\n  }\n': SEARCH_QUERY_RESULT;
     '\n  *[_type == "page" && slug.current == $slug][0] {\n    ...,\n    seo {\n      ...,\n      ogImage {\n        ...,\n        asset->\n      }\n    },\n    header-> {\n      ...,\n      logo {\n        ...,\n        asset->\n      },\n      favicon {\n        ...,\n        asset->\n      }\n    },\n    pageBuilder[] {\n      ...,\n      _type == "heroBlock" => {\n        heroImage {\n          ...,\n          asset->\n        }\n      },\n      _type == "featuresBlock" => {\n        featureImage {\n          ...,\n          asset->\n        }\n      },\n      _type == "advertisingBlock" => {\n        promotionalImage {\n          ...,\n          asset->\n        }\n      },\n      _type == "authorBioBlock" => {\n        avatar {\n          ...,\n          asset->\n        }\n      },\n      _type == "socialShareBlock" => {\n        ogImage {\n          ...,\n          asset->\n        }\n      },\n      _type == "splitImageBlock" => {\n        image {\n          ...,\n          asset->\n        }\n      },\n      _type == "twoColumnLayout" => {\n        ...,\n        leftColumn[] {\n          ...,\n          _type == "featuresBlock" => { featureImage { ..., asset-> } },\n          _type == "advertisingBlock" => { promotionalImage { ..., asset-> } },\n          _type == "authorBioBlock" => { avatar { ..., asset-> } },\n          _type == "socialShareBlock" => { ogImage { ..., asset-> } }\n        },\n        rightColumn[] {\n          ...,\n          _type == "featuresBlock" => { featureImage { ..., asset-> } },\n          _type == "advertisingBlock" => { promotionalImage { ..., asset-> } },\n          _type == "authorBioBlock" => { avatar { ..., asset-> } },\n          _type == "socialShareBlock" => { ogImage { ..., asset-> } }\n        }\n      }\n    },\n    footer-> {\n      ...,\n      logos[] {\n        ...,\n        asset->\n      }\n    }\n  }\n': PAGE_QUERY_RESULT;
   }
+}
+// Lets @sanity/client releases that predate the global registry read it too
+declare module "@sanity/client" {
+  interface SanityQueries extends globalThis.SanityQueries {}
 }

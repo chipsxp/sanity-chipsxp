@@ -1,5 +1,5 @@
 import { Heading, Text, Container, Flex, Box } from "@radix-ui/themes";
-import { urlFor } from "@/sanity/lib/image";
+import { Image } from "next-sanity/image";
 import { PAGE_QUERY_RESULT } from "@/sanity.types";
 
 export type HeroBlockData = Extract<
@@ -8,7 +8,25 @@ export type HeroBlockData = Extract<
 >;
 
 export function HeroBlock({ data }: { data: HeroBlockData }) {
-  const imageUrl = data.heroImage?.asset ? urlFor(data.heroImage).url() : undefined;
+  const heroImage = data.heroImage;
+
+  const imageEl = heroImage?.asset ? (
+    <Image
+      src={heroImage}
+      alt={heroImage.alt || ""}
+      width={960}
+      sizes="(max-width: 768px) 100vw, 50vw"
+      placeholder="blur"
+      preload
+      loading="eager"
+      style={{
+        width: "100%",
+        height: "auto",
+        borderRadius: "var(--radius-4)",
+        display: "block",
+      }}
+    />
+  ) : undefined;
 
   return (
     <Box py="9" style={{ backgroundColor: "var(--accent-a3)" }}>
@@ -22,14 +40,22 @@ export function HeroBlock({ data }: { data: HeroBlockData }) {
               {data.answers || "Missing Answers/Subheadline"}
             </Text>
           </Box>
-          
-          {imageUrl && (
-            <Box style={{ flex: 1 }}>
-              <img 
-                src={imageUrl} 
-                alt={data.heroImage?.alt || "Hero Image"} 
-                style={{ width: "100%", borderRadius: "var(--radius-4)", objectFit: "cover" }}
-              />
+
+          {imageEl && (
+            <Box style={{ flex: 1, minWidth: 0 }}>
+              {heroImage?.link ? (
+                <a
+                  href={heroImage.link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={heroImage.alt || "Open link"}
+                  style={{ display: "block", width: "100%" }}
+                >
+                  {imageEl}
+                </a>
+              ) : (
+                imageEl
+              )}
             </Box>
           )}
         </Flex>
