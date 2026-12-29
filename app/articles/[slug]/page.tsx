@@ -22,6 +22,7 @@ export default async function ArticlePage(props: { params: Promise<Params> }) {
   const { data } = await sanityFetch({
     query: ARTICLE_QUERY,
     params: { slug: params.slug },
+    stega: false, // Clean TypeGen types; no stega.studioUrl is configured on the client
   });
 
   // Explicitly type from generated types: `sanityFetch`'s generic inference can

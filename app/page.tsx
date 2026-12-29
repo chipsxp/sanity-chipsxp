@@ -43,9 +43,11 @@ export async function generateMetadata(): Promise<Metadata> {
 
 export default async function HomePage() {
   // We fetch the document with slug 'home'
+  // stega: false keeps clean TypeGen types (client has no stega.studioUrl configured)
   const { data } = await sanityFetch({
     query: PAGE_QUERY,
     params: { slug: "home" },
+    stega: false,
   });
   const page = data as PAGE_QUERY_RESULT | null;
 

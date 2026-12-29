@@ -3,6 +3,12 @@ import { HeroBlock } from "./blocks/HeroBlock";
 import { FeaturesBlock } from "./blocks/FeaturesBlock";
 import { TwoColumnLayoutBlock } from "./blocks/TwoColumnLayoutBlock";
 import { SplitImageBlock } from "./blocks/SplitImageBlock";
+import { FaqBlock } from "./blocks/FaqBlock";
+import { AdvertisingBlock } from "./blocks/AdvertisingBlock";
+import { AuthorBioBlock } from "./blocks/AuthorBioBlock";
+import { SocialShareBlock } from "./blocks/SocialShareBlock";
+import { SearchBlock } from "./blocks/SearchBlock";
+import { ArticleListBlock } from "./blocks/ArticleListBlock";
 
 type PageBuilderProps = {
   blocks: NonNullable<NonNullable<PAGE_QUERY_RESULT>["pageBuilder"]>;
@@ -25,19 +31,29 @@ export function PageBuilder({ blocks }: PageBuilderProps) {
             return <TwoColumnLayoutBlock key={block._key || index} data={block} />;
           case "splitImageBlock":
             return <SplitImageBlock key={block._key || index} data={block} />;
+          case "faqBlock":
+            return <FaqBlock key={block._key || index} data={block} />;
+          case "advertisingBlock":
+            return <AdvertisingBlock key={block._key || index} data={block} />;
+          case "authorBioBlock":
+            return <AuthorBioBlock key={block._key || index} data={block} />;
+          case "socialShareBlock":
+            return <SocialShareBlock key={block._key || index} data={block} />;
+          case "searchBlock":
+            return <SearchBlock key={block._key || index} data={block} />;
           case "articleListBlock":
+            return <ArticleListBlock key={block._key || index} data={block} />;
+          default: {
+            // All known block types are handled above; this guards against
+            // future schema additions. Cast keeps the branch valid when the
+            // union is exhaustively covered (block narrows to `never`).
+            const unhandled = block as { _key?: string; _type?: string };
             return (
-              <div key={block._key || index} className="p-4 border border-dashed border-gray-400 text-gray-500 text-center">
-                Article List Block (Title: {block.title}, Limit: {block.limit}) - Implementation pending article queries
+              <div key={unhandled._key || index} className="p-4 border border-dashed border-gray-400 text-gray-500 text-center">
+                Unhandled block component: {unhandled._type}
               </div>
             );
-          // Other blocks like faqBlock, advertisingBlock, etc. will go here
-          default:
-            return (
-              <div key={block._key || index} className="p-4 border border-dashed border-gray-400 text-gray-500 text-center">
-                Unhandled block component: {block._type}
-              </div>
-            );
+          }
         }
       })}
     </div>

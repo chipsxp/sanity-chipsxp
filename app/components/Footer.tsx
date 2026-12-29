@@ -1,5 +1,5 @@
 import { urlFor } from "@/sanity/lib/image";
-import { Flex, Text, Box, Grid, Link as RadixLink, Button } from "@radix-ui/themes";
+import { Flex, Text, Box, Grid, Button } from "@radix-ui/themes";
 import Link from "next/link";
 import Image from "next/image";
 import type { PAGE_QUERY_RESULT } from "@/sanity.types";

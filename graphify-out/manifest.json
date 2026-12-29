@@ -1,41 +1,1460 @@
 {
-  "C:\\Users\\manag\\Github-repo\\sanity-chipsxp\\eslint.config.mjs": 1781836303.2271025,
-  "C:\\Users\\manag\\Github-repo\\sanity-chipsxp\\next-env.d.ts": 1781836303.361094,
-  "C:\\Users\\manag\\Github-repo\\sanity-chipsxp\\next.config.ts": 1781836303.3773472,
-  "C:\\Users\\manag\\Github-repo\\sanity-chipsxp\\postcss.config.mjs": 1781836303.2625582,
-  "C:\\Users\\manag\\Github-repo\\sanity-chipsxp\\sanity.cli.ts": 1781837189.499822,
-  "C:\\Users\\manag\\Github-repo\\sanity-chipsxp\\sanity.config.ts": 1781837189.4948902,
-  "C:\\Users\\manag\\Github-repo\\sanity-chipsxp\\app\\layout.tsx": 1781836303.4216094,
-  "C:\\Users\\manag\\Github-repo\\sanity-chipsxp\\app\\page.tsx": 1781836303.4216094,
-  "C:\\Users\\manag\\Github-repo\\sanity-chipsxp\\app\\studio\\[[...tool]]\\page.tsx": 1781837189.4948902,
-  "C:\\Users\\manag\\Github-repo\\sanity-chipsxp\\sanity\\env.ts": 1781837210.2358694,
-  "C:\\Users\\manag\\Github-repo\\sanity-chipsxp\\sanity\\structure.ts": 1781837210.2530177,
-  "C:\\Users\\manag\\Github-repo\\sanity-chipsxp\\sanity\\lib\\client.ts": 1781837210.2358694,
-  "C:\\Users\\manag\\Github-repo\\sanity-chipsxp\\sanity\\lib\\image.ts": 1781837210.2473228,
-  "C:\\Users\\manag\\Github-repo\\sanity-chipsxp\\sanity\\lib\\live.ts": 1781837210.2473228,
-  "C:\\Users\\manag\\Github-repo\\sanity-chipsxp\\sanity\\schemaTypes\\index.ts": 1781837210.2530177,
-  "C:\\Users\\manag\\Github-repo\\sanity-chipsxp\\AGENTS.md": 1781847359.1421807,
-  "C:\\Users\\manag\\Github-repo\\sanity-chipsxp\\CLAUDE.md": 1781847359.1909628,
-  "C:\\Users\\manag\\Github-repo\\sanity-chipsxp\\README.md": 1781836303.1811357,
-  "C:\\Users\\manag\\Github-repo\\sanity-chipsxp\\docs\\project_notes\\bugs.md": 1781848074.278304,
-  "C:\\Users\\manag\\Github-repo\\sanity-chipsxp\\docs\\project_notes\\decisions.md": 1781848069.9853551,
-  "C:\\Users\\manag\\Github-repo\\sanity-chipsxp\\docs\\project_notes\\issues.md": 1781848078.1776483,
-  "C:\\Users\\manag\\Github-repo\\sanity-chipsxp\\docs\\project_notes\\key_facts.md": 1781848059.5105603,
-  "C:\\Users\\manag\\Github-repo\\sanity-chipsxp\\graphify-out\\graph.html": 1781848457.0877814,
-  "C:\\Users\\manag\\Github-repo\\sanity-chipsxp\\graphify-out\\GRAPH_REPORT.md": 1781848457.0877814,
-  "C:\\Users\\manag\\Github-repo\\sanity-chipsxp\\library\\Index Card Agent Actions & AI Integration Generate, Translate.md": 1781831807.6554618,
-  "C:\\Users\\manag\\Github-repo\\sanity-chipsxp\\library\\Index Card Embeddings Indexing & Semantic Search.md": 1781831812.5761895,
-  "C:\\Users\\manag\\Github-repo\\sanity-chipsxp\\library\\Index Card Sanity & LLM Documentation Library.md": 1781831796.1154416,
-  "C:\\Users\\manag\\Github-repo\\sanity-chipsxp\\library\\Index Card Sanity Core Concepts & Project Setup.md": 1781831799.6438606,
-  "C:\\Users\\manag\\Github-repo\\sanity-chipsxp\\library\\Index Card Sanity Documentation & Library References.md": 1781831817.7739289,
-  "C:\\Users\\manag\\Github-repo\\sanity-chipsxp\\library\\Index Card Sanity React SDK Hooks & Components.md": 1781831803.0541627,
-  "C:\\Users\\manag\\Github-repo\\sanity-chipsxp\\library\\Index Card Unstructured Task File Placeholder.md": 1781831821.9895687,
-  "C:\\Users\\manag\\Github-repo\\sanity-chipsxp\\library\\llms-full.md": 1781804022.8398435,
-  "C:\\Users\\manag\\Github-repo\\sanity-chipsxp\\library\\llms.md": 1781804051.1360748,
-  "C:\\Users\\manag\\Github-repo\\sanity-chipsxp\\library\\Tasks.md": 1781828234.8137324,
-  "C:\\Users\\manag\\Github-repo\\sanity-chipsxp\\public\\file.svg": 1781836303.2760804,
-  "C:\\Users\\manag\\Github-repo\\sanity-chipsxp\\public\\globe.svg": 1781836303.2921677,
-  "C:\\Users\\manag\\Github-repo\\sanity-chipsxp\\public\\next.svg": 1781836303.3077605,
-  "C:\\Users\\manag\\Github-repo\\sanity-chipsxp\\public\\vercel.svg": 1781836303.3238761,
-  "C:\\Users\\manag\\Github-repo\\sanity-chipsxp\\public\\window.svg": 1781836303.3396404
+  ".agent/skills/mastering-typescript/.skilz-manifest.yaml": {
+    "mtime": 1790994417.890437,
+    "seen": 1798506636.2542043,
+    "ast_hash": "1a0074974f8a2e80e7729b10453e6f46",
+    "semantic_hash": ""
+  },
+  ".agent/skills/mastering-typescript/assets/eslint-template.js": {
+    "mtime": 1790994417.890437,
+    "seen": 1798506636.2542114,
+    "ast_hash": "4a621610763dc870684206268219541a",
+    "semantic_hash": ""
+  },
+  ".agent/skills/mastering-typescript/assets/tsconfig-template.json": {
+    "mtime": 1790994417.890437,
+    "seen": 1798506636.2542143,
+    "ast_hash": "8df3b6a04a03b88da3a01da8902bbda3",
+    "semantic_hash": ""
+  },
+  ".agent/skills/mastering-typescript/scripts/validate-setup.sh": {
+    "mtime": 1790994417.890437,
+    "seen": 1798506636.2542162,
+    "ast_hash": "106326ae9fbd7f57b567a776da098748",
+    "semantic_hash": ""
+  },
+  ".agent/skills/project-memory/.skilz-manifest.yaml": {
+    "mtime": 1790994417.890437,
+    "seen": 1798506636.2542186,
+    "ast_hash": "90c4cb83482efd40cd26a053c717e24c",
+    "semantic_hash": ""
+  },
+  ".agents/skills/mastering-typescript/.skilz-manifest.yaml": {
+    "mtime": 1790994417.9540637,
+    "seen": 1798506636.25422,
+    "ast_hash": "96ce1fef47335a859821426f90bded1e",
+    "semantic_hash": ""
+  },
+  ".agents/skills/mastering-typescript/assets/eslint-template.js": {
+    "mtime": 1790994417.9540637,
+    "seen": 1798506636.254222,
+    "ast_hash": "4a621610763dc870684206268219541a",
+    "semantic_hash": ""
+  },
+  ".agents/skills/mastering-typescript/assets/tsconfig-template.json": {
+    "mtime": 1790994417.9540637,
+    "seen": 1798506636.2542233,
+    "ast_hash": "8df3b6a04a03b88da3a01da8902bbda3",
+    "semantic_hash": ""
+  },
+  ".agents/skills/mastering-typescript/scripts/validate-setup.sh": {
+    "mtime": 1790994417.9679213,
+    "seen": 1798506636.2542245,
+    "ast_hash": "106326ae9fbd7f57b567a776da098748",
+    "semantic_hash": ""
+  },
+  ".agents/skills/project-memory/.skilz-manifest.yaml": {
+    "mtime": 1790994417.9679213,
+    "seen": 1798506636.2542262,
+    "ast_hash": "dfc2fc6d4e8d5bbccb8217506fcaaeb6",
+    "semantic_hash": ""
+  },
+  ".claude/settings.json": {
+    "mtime": 1790994417.9540637,
+    "seen": 1798506636.2542279,
+    "ast_hash": "5d08b0a6bf4038773eb41418d5659014",
+    "semantic_hash": ""
+  },
+  ".claude/skills/mastering-typescript/.skilz-manifest.yaml": {
+    "mtime": 1790994417.9540637,
+    "seen": 1798506636.2542295,
+    "ast_hash": "96ce1fef47335a859821426f90bded1e",
+    "semantic_hash": ""
+  },
+  ".claude/skills/mastering-typescript/assets/eslint-template.js": {
+    "mtime": 1790994417.9540637,
+    "seen": 1798506636.254231,
+    "ast_hash": "4a621610763dc870684206268219541a",
+    "semantic_hash": ""
+  },
+  ".claude/skills/mastering-typescript/assets/tsconfig-template.json": {
+    "mtime": 1790994417.9540637,
+    "seen": 1798506636.2542326,
+    "ast_hash": "8df3b6a04a03b88da3a01da8902bbda3",
+    "semantic_hash": ""
+  },
+  ".claude/skills/mastering-typescript/scripts/validate-setup.sh": {
+    "mtime": 1790994417.9679213,
+    "seen": 1798506636.254234,
+    "ast_hash": "106326ae9fbd7f57b567a776da098748",
+    "semantic_hash": ""
+  },
+  ".claude/skills/project-memory/.skilz-manifest.yaml": {
+    "mtime": 1790994417.9679213,
+    "seen": 1798506636.254236,
+    "ast_hash": "dfc2fc6d4e8d5bbccb8217506fcaaeb6",
+    "semantic_hash": ""
+  },
+  ".cline/skills/mastering-typescript/.skilz-manifest.yaml": {
+    "mtime": 1790994417.9700284,
+    "seen": 1798506636.2542372,
+    "ast_hash": "26d9b679aa04cdc9980a091f23a2d045",
+    "semantic_hash": ""
+  },
+  ".cline/skills/mastering-typescript/assets/eslint-template.js": {
+    "mtime": 1790994417.9700284,
+    "seen": 1798506636.2542386,
+    "ast_hash": "4a621610763dc870684206268219541a",
+    "semantic_hash": ""
+  },
+  ".cline/skills/mastering-typescript/assets/tsconfig-template.json": {
+    "mtime": 1790994417.9700284,
+    "seen": 1798506636.2542405,
+    "ast_hash": "8df3b6a04a03b88da3a01da8902bbda3",
+    "semantic_hash": ""
+  },
+  ".cline/skills/mastering-typescript/scripts/validate-setup.sh": {
+    "mtime": 1790994417.9804058,
+    "seen": 1798506636.2542417,
+    "ast_hash": "106326ae9fbd7f57b567a776da098748",
+    "semantic_hash": ""
+  },
+  ".cline/skills/project-memory/.skilz-manifest.yaml": {
+    "mtime": 1790994417.9804058,
+    "seen": 1798506636.2542436,
+    "ast_hash": "e47bfb5bfccb5c27369a1c0eb13bf772",
+    "semantic_hash": ""
+  },
+  ".github/skills/mastering-typescript/.skilz-manifest.yaml": {
+    "mtime": 1790994417.986145,
+    "seen": 1798506636.254245,
+    "ast_hash": "f97723e2aca7f2c269c58d7f8b6a0f82",
+    "semantic_hash": ""
+  },
+  ".github/skills/mastering-typescript/assets/eslint-template.js": {
+    "mtime": 1790994417.986145,
+    "seen": 1798506636.2542472,
+    "ast_hash": "4a621610763dc870684206268219541a",
+    "semantic_hash": ""
+  },
+  ".github/skills/mastering-typescript/assets/tsconfig-template.json": {
+    "mtime": 1790994417.986145,
+    "seen": 1798506636.2542493,
+    "ast_hash": "8df3b6a04a03b88da3a01da8902bbda3",
+    "semantic_hash": ""
+  },
+  ".github/skills/mastering-typescript/scripts/validate-setup.sh": {
+    "mtime": 1790994417.986145,
+    "seen": 1798506636.2542508,
+    "ast_hash": "106326ae9fbd7f57b567a776da098748",
+    "semantic_hash": ""
+  },
+  ".github/skills/project-memory/.skilz-manifest.yaml": {
+    "mtime": 1790994417.986145,
+    "seen": 1798506636.2542522,
+    "ast_hash": "23d8b340cb8a6c8db17d94193cec2a41",
+    "semantic_hash": ""
+  },
+  ".github/workflows/playwright.yml": {
+    "mtime": 1790994417.986145,
+    "seen": 1798506636.2542539,
+    "ast_hash": "86288d279954db123951d0d3abf23541",
+    "semantic_hash": ""
+  },
+  "app/articles/[slug]/page.tsx": {
+    "mtime": 1798496714.3703923,
+    "seen": 1798506636.2542553,
+    "ast_hash": "2b4f3fce399a40e750f9612eb29e37eb",
+    "semantic_hash": ""
+  },
+  "app/components/Footer.tsx": {
+    "mtime": 1798507256.7620409,
+    "seen": 1798507450.7083194,
+    "ast_hash": "9f511c58b28a20d680d3389fd781c663",
+    "semantic_hash": ""
+  },
+  "app/components/Header.tsx": {
+    "mtime": 1798507254.6603792,
+    "seen": 1798507450.7083216,
+    "ast_hash": "e37c0ececa700a5ee9d331fbfe17c468",
+    "semantic_hash": ""
+  },
+  "app/components/PageBuilder.tsx": {
+    "mtime": 1798505356.7793489,
+    "seen": 1798506636.2542598,
+    "ast_hash": "441c842bb1ba2c7a629ac89d79b80fc7",
+    "semantic_hash": ""
+  },
+  "app/components/PortableTextRenderer.tsx": {
+    "mtime": 1798509537.980199,
+    "seen": 1798509579.1689782,
+    "ast_hash": "bc26b52f31778f048c45aa7a0b5564d5",
+    "semantic_hash": ""
+  },
+  "app/components/blocks/AdvertisingBlock.tsx": {
+    "mtime": 1798507064.9373305,
+    "seen": 1798507450.7083266,
+    "ast_hash": "7e2e82593df9791cad3eec9c3d519ddc",
+    "semantic_hash": ""
+  },
+  "app/components/blocks/ArticleListBlock.tsx": {
+    "mtime": 1798506691.1943793,
+    "seen": 1798507450.7083282,
+    "ast_hash": "ca4f8a62a5bdaa244a466253d6edb6e5",
+    "semantic_hash": ""
+  },
+  "app/components/blocks/AuthorBioBlock.tsx": {
+    "mtime": 1798504752.9024756,
+    "seen": 1798506636.2542655,
+    "ast_hash": "96d1b646e9002fe48b6dad105b7fbc26",
+    "semantic_hash": ""
+  },
+  "app/components/blocks/FaqBlock.tsx": {
+    "mtime": 1798504748.7288678,
+    "seen": 1798506636.2542672,
+    "ast_hash": "e769bf4501f2b912fb1239140a7e7100",
+    "semantic_hash": ""
+  },
+  "app/components/blocks/FeaturesBlock.tsx": {
+    "mtime": 1798509535.699953,
+    "seen": 1798509579.1689878,
+    "ast_hash": "a18b75c1f027c698a7714f16f520131a",
+    "semantic_hash": ""
+  },
+  "app/components/blocks/HeroBlock.tsx": {
+    "mtime": 1798509533.4496293,
+    "seen": 1798509579.1689892,
+    "ast_hash": "3ec8d5771d053f23a8cb33727e9c4ab7",
+    "semantic_hash": ""
+  },
+  "app/components/blocks/SearchBlock.tsx": {
+    "mtime": 1798507070.9912188,
+    "seen": 1798507450.7083366,
+    "ast_hash": "c23d7dc6347d34693aaf0017cb3817cc",
+    "semantic_hash": ""
+  },
+  "app/components/blocks/SocialShareBlock.tsx": {
+    "mtime": 1798507087.4391174,
+    "seen": 1798507450.7083383,
+    "ast_hash": "aefa2fc7c980249dc6684da95e9c5316",
+    "semantic_hash": ""
+  },
+  "app/components/blocks/SplitImageBlock.tsx": {
+    "mtime": 1798506687.1304991,
+    "seen": 1798507450.7083397,
+    "ast_hash": "76109dd6eb24a897aea7f4710bce7f56",
+    "semantic_hash": ""
+  },
+  "app/components/blocks/TwoColumnLayoutBlock.tsx": {
+    "mtime": 1790994418.0057266,
+    "seen": 1798506636.254276,
+    "ast_hash": "ad7d294ab7a213d52825ef7f2a98a9f9",
+    "semantic_hash": ""
+  },
+  "app/layout.tsx": {
+    "mtime": 1790994418.0057266,
+    "seen": 1798506636.2542777,
+    "ast_hash": "4103d23d9c4342f564f364c03aa55e01",
+    "semantic_hash": ""
+  },
+  "app/page.tsx": {
+    "mtime": 1798496712.3331964,
+    "seen": 1798506636.2542799,
+    "ast_hash": "6f0d9011441b7b70f35fca5fd16ae14a",
+    "semantic_hash": ""
+  },
+  "app/robots.ts": {
+    "mtime": 1790994418.0057266,
+    "seen": 1798506636.2542815,
+    "ast_hash": "9121595596dc679eaee6c43f652dd6d0",
+    "semantic_hash": ""
+  },
+  "app/sitemap.ts": {
+    "mtime": 1790994418.0057266,
+    "seen": 1798506636.2542827,
+    "ast_hash": "5c8145bd307972b76d1630293bc2205b",
+    "semantic_hash": ""
+  },
+  "app/studio/[[...tool]]/page.tsx": {
+    "mtime": 1790994418.0057266,
+    "seen": 1798506636.2542846,
+    "ast_hash": "e5b3d16d92c573b555a2d1b5b12e914f",
+    "semantic_hash": ""
+  },
+  "eslint.config.mjs": {
+    "mtime": 1790994418.017789,
+    "seen": 1798506636.254286,
+    "ast_hash": "1e55851aa2e3f8bfd112d929a30b36cb",
+    "semantic_hash": ""
+  },
+  "library/sanity-sdk-react.json": {
+    "mtime": 1790994418.1392963,
+    "seen": 1798506636.2542877,
+    "ast_hash": "925937f827d94ce41b09ba9b87125933",
+    "semantic_hash": ""
+  },
+  "library/sanity-ui.json": {
+    "mtime": 1790994418.1413076,
+    "seen": 1798506636.254289,
+    "ast_hash": "adbd2a1beb98694541667ff6f11837cb",
+    "semantic_hash": ""
+  },
+  "next.config.ts": {
+    "mtime": 1790994418.1413076,
+    "seen": 1798506636.2542906,
+    "ast_hash": "c454b231fd32d2583eb8bfd98354c438",
+    "semantic_hash": ""
+  },
+  "package.json": {
+    "mtime": 1798502369.112731,
+    "seen": 1798506636.2542922,
+    "ast_hash": "d92a86df031a342c4cd7c86f500102f0",
+    "semantic_hash": ""
+  },
+  "playwright.config.ts": {
+    "mtime": 1790994418.1413076,
+    "seen": 1798506636.2542934,
+    "ast_hash": "b825ea2863466980413a1edbc989061c",
+    "semantic_hash": ""
+  },
+  "postcss.config.mjs": {
+    "mtime": 1790994418.1413076,
+    "seen": 1798506636.254295,
+    "ast_hash": "481fac0fdecd70e1821cc30b86030c1a",
+    "semantic_hash": ""
+  },
+  "sanity.cli.ts": {
+    "mtime": 1798501806.539145,
+    "seen": 1798506636.2542965,
+    "ast_hash": "87a030b59c44ccb1e93f6edfaa44a490",
+    "semantic_hash": ""
+  },
+  "sanity.config.ts": {
+    "mtime": 1790994418.1413076,
+    "seen": 1798506636.2542984,
+    "ast_hash": "bf546f524d67e0757e4ca6d1aec0da7d",
+    "semantic_hash": ""
+  },
+  "sanity.types.ts": {
+    "mtime": 1798507888.168694,
+    "seen": 1798509579.1690226,
+    "ast_hash": "49eaa65d511d64536bb352b2a9796300",
+    "semantic_hash": ""
+  },
+  "sanity/env.ts": {
+    "mtime": 1790994418.1413076,
+    "seen": 1798506636.254301,
+    "ast_hash": "d5588b32b289d62d7a7af982e98d09d8",
+    "semantic_hash": ""
+  },
+  "sanity/lib/browser.ts": {
+    "mtime": 1798504746.650008,
+    "seen": 1798506636.254303,
+    "ast_hash": "20a8d06a9afef91a210c4d64e0579752",
+    "semantic_hash": ""
+  },
+  "sanity/lib/client.ts": {
+    "mtime": 1790994418.1413076,
+    "seen": 1798506636.2543044,
+    "ast_hash": "3c6ccc1dab9d6dc132cf51bda36b749c",
+    "semantic_hash": ""
+  },
+  "sanity/lib/image.ts": {
+    "mtime": 1790994418.1413076,
+    "seen": 1798506636.2543058,
+    "ast_hash": "60d68cc9e13a14a75e4c6699df93e8d4",
+    "semantic_hash": ""
+  },
+  "sanity/lib/live.ts": {
+    "mtime": 1790994418.1413076,
+    "seen": 1798506636.2543073,
+    "ast_hash": "92827b6c78dfab9fa0d1ed72133698ed",
+    "semantic_hash": ""
+  },
+  "sanity/lib/queries.ts": {
+    "mtime": 1798504744.5525863,
+    "seen": 1798506636.254309,
+    "ast_hash": "f48914a1bb5d6f1a004ad389afcdd5ee",
+    "semantic_hash": ""
+  },
+  "sanity/schemaTypes/documents/article.ts": {
+    "mtime": 1790994418.1413076,
+    "seen": 1798506636.2543101,
+    "ast_hash": "e27f369bd84be00a93119fd72672207e",
+    "semantic_hash": ""
+  },
+  "sanity/schemaTypes/documents/comment.ts": {
+    "mtime": 1790994418.1532195,
+    "seen": 1798506636.254312,
+    "ast_hash": "1cd52b5e722be62f895d8629b5fef203",
+    "semantic_hash": ""
+  },
+  "sanity/schemaTypes/documents/page.ts": {
+    "mtime": 1790994418.1532195,
+    "seen": 1798506636.2543137,
+    "ast_hash": "2d5805b870a8c0fe49e8282723c6cb53",
+    "semantic_hash": ""
+  },
+  "sanity/schemaTypes/documents/siteFooter.ts": {
+    "mtime": 1790994418.1532195,
+    "seen": 1798506636.2543154,
+    "ast_hash": "181ee8df802fe61199fb8a3bbe680797",
+    "semantic_hash": ""
+  },
+  "sanity/schemaTypes/documents/siteHeader.ts": {
+    "mtime": 1790994418.1532195,
+    "seen": 1798506636.2543166,
+    "ast_hash": "b9bd39abfa88ba8bf4f041cfa111411c",
+    "semantic_hash": ""
+  },
+  "sanity/schemaTypes/index.ts": {
+    "mtime": 1790994418.1532195,
+    "seen": 1798506636.254318,
+    "ast_hash": "de899b3dfcfb7c5edbd54c8477984d71",
+    "semantic_hash": ""
+  },
+  "sanity/schemaTypes/objects/accessibleImage.ts": {
+    "mtime": 1790994418.1532195,
+    "seen": 1798506636.2543201,
+    "ast_hash": "e32ef373ac8f9891232532c5498c7627",
+    "semantic_hash": ""
+  },
+  "sanity/schemaTypes/objects/blocks/advertisingBlock.ts": {
+    "mtime": 1790994418.1532195,
+    "seen": 1798506636.2543213,
+    "ast_hash": "8801047212cfd0bf6fbdd2354f9d9574",
+    "semantic_hash": ""
+  },
+  "sanity/schemaTypes/objects/blocks/articleListBlock.ts": {
+    "mtime": 1790994418.1532195,
+    "seen": 1798506636.2543232,
+    "ast_hash": "e33bfd6726cc07a0ae42cec399401d93",
+    "semantic_hash": ""
+  },
+  "sanity/schemaTypes/objects/blocks/authorBioBlock.ts": {
+    "mtime": 1790994418.1532195,
+    "seen": 1798506636.2543244,
+    "ast_hash": "ddc2a8051f38c311cda7e6f1e56d0620",
+    "semantic_hash": ""
+  },
+  "sanity/schemaTypes/objects/blocks/faqBlock.ts": {
+    "mtime": 1790994418.1532195,
+    "seen": 1798506636.254326,
+    "ast_hash": "b27c476acc1d93e7bf0db57b71df1272",
+    "semantic_hash": ""
+  },
+  "sanity/schemaTypes/objects/blocks/featuresBlock.ts": {
+    "mtime": 1790994418.1532195,
+    "seen": 1798506636.2543278,
+    "ast_hash": "866aff27af789907603b1a6a00dd7371",
+    "semantic_hash": ""
+  },
+  "sanity/schemaTypes/objects/blocks/heroBlock.ts": {
+    "mtime": 1790994418.1532195,
+    "seen": 1798506636.2543294,
+    "ast_hash": "4070dbebfb713c9638cdcd0ce405f5e0",
+    "semantic_hash": ""
+  },
+  "sanity/schemaTypes/objects/blocks/searchBlock.ts": {
+    "mtime": 1790994418.1532195,
+    "seen": 1798506636.2543309,
+    "ast_hash": "c903528f1b99c619233ad4a111f44eaa",
+    "semantic_hash": ""
+  },
+  "sanity/schemaTypes/objects/blocks/socialShareBlock.ts": {
+    "mtime": 1790994418.1532195,
+    "seen": 1798506636.2543323,
+    "ast_hash": "6a4301404e631e269d2f42022d545172",
+    "semantic_hash": ""
+  },
+  "sanity/schemaTypes/objects/blocks/splitImageBlock.ts": {
+    "mtime": 1790994418.1532195,
+    "seen": 1798506636.254334,
+    "ast_hash": "6e9c03a4dcd4a05df7e6858e99852dee",
+    "semantic_hash": ""
+  },
+  "sanity/schemaTypes/objects/blocks/twoColumnLayout.ts": {
+    "mtime": 1790994418.1532195,
+    "seen": 1798506636.2543354,
+    "ast_hash": "bf32f0f10df588a0075ed374dc15a259",
+    "semantic_hash": ""
+  },
+  "sanity/schemaTypes/objects/footer.ts": {
+    "mtime": 1790994418.1532195,
+    "seen": 1798506636.254337,
+    "ast_hash": "372ef68f3ea712a3d6c2907cd29a1d1b",
+    "semantic_hash": ""
+  },
+  "sanity/schemaTypes/objects/header.ts": {
+    "mtime": 1790994418.1532195,
+    "seen": 1798506636.2543383,
+    "ast_hash": "c10a0e4f4e75cbf7100a256ff7eba39a",
+    "semantic_hash": ""
+  },
+  "sanity/schemaTypes/objects/portableText.ts": {
+    "mtime": 1790994418.1532195,
+    "seen": 1798506636.25434,
+    "ast_hash": "eac076fd2be2977ec1acaea3e042fbf1",
+    "semantic_hash": ""
+  },
+  "sanity/schemaTypes/objects/seo.ts": {
+    "mtime": 1790994418.1532195,
+    "seen": 1798506636.2543414,
+    "ast_hash": "34e5becf4c3abb5ed736101bb1dcc21b",
+    "semantic_hash": ""
+  },
+  "sanity/structure.ts": {
+    "mtime": 1790994418.1532195,
+    "seen": 1798506636.2543428,
+    "ast_hash": "4e0b746b8dedfc694d056f213de1315c",
+    "semantic_hash": ""
+  },
+  "schema.json": {
+    "mtime": 1798507884.9799802,
+    "seen": 1798509579.169074,
+    "ast_hash": "14e23d6f2c4c736366dbd67c94d6d012",
+    "semantic_hash": ""
+  },
+  "skills-lock.json": {
+    "mtime": 1790994418.1532195,
+    "seen": 1798506636.2543468,
+    "ast_hash": "3c9472440888d09a51cc44d32cba43b1",
+    "semantic_hash": ""
+  },
+  "tests/sanity-chipsxp.spec.ts": {
+    "mtime": 1790994418.1532195,
+    "seen": 1798506636.2543483,
+    "ast_hash": "c64f0798834fa49eb2495c017bc192d5",
+    "semantic_hash": ""
+  },
+  "tsconfig.json": {
+    "mtime": 1790994418.1532195,
+    "seen": 1798506636.2543497,
+    "ast_hash": "ab575e944f15d39a5486cf9fca385c5e",
+    "semantic_hash": ""
+  },
+  ".agent/skills/mastering-typescript/SKILL.md": {
+    "mtime": 1790994417.890437,
+    "seen": 1798506636.2543514,
+    "ast_hash": "40d42cf2907c020fce2abb5e0f2cad8f",
+    "semantic_hash": ""
+  },
+  ".agent/skills/mastering-typescript/references/enterprise-patterns.md": {
+    "mtime": 1790994417.890437,
+    "seen": 1798506636.2543528,
+    "ast_hash": "f4e744c939131afef0c262e255c286b2",
+    "semantic_hash": ""
+  },
+  ".agent/skills/mastering-typescript/references/generics.md": {
+    "mtime": 1790994417.890437,
+    "seen": 1798506636.2543542,
+    "ast_hash": "9b488589388ec5506f7bde8c9cf681c7",
+    "semantic_hash": ""
+  },
+  ".agent/skills/mastering-typescript/references/nestjs-integration.md": {
+    "mtime": 1790994417.890437,
+    "seen": 1798506636.2543557,
+    "ast_hash": "fd14080024728c35a74555831a568fc3",
+    "semantic_hash": ""
+  },
+  ".agent/skills/mastering-typescript/references/react-integration.md": {
+    "mtime": 1790994417.890437,
+    "seen": 1798506636.2543576,
+    "ast_hash": "f0fc48eebb5694249b277cd74722193c",
+    "semantic_hash": ""
+  },
+  ".agent/skills/mastering-typescript/references/toolchain.md": {
+    "mtime": 1790994417.890437,
+    "seen": 1798506636.2543588,
+    "ast_hash": "bbefe55f8906029d8c3c2f8427eff821",
+    "semantic_hash": ""
+  },
+  ".agent/skills/mastering-typescript/references/type-system.md": {
+    "mtime": 1790994417.890437,
+    "seen": 1798506636.2543604,
+    "ast_hash": "147f95122ccaeee4d12f5da364478347",
+    "semantic_hash": ""
+  },
+  ".agent/skills/project-memory/README.md": {
+    "mtime": 1790994417.890437,
+    "seen": 1798506636.254362,
+    "ast_hash": "8e535dbe59cca7e5eaf9109e1ec6171d",
+    "semantic_hash": ""
+  },
+  ".agent/skills/project-memory/SKILL.md": {
+    "mtime": 1790994417.890437,
+    "seen": 1798506636.2543633,
+    "ast_hash": "8372698487579edd91279bc528b83b3c",
+    "semantic_hash": ""
+  },
+  ".agent/skills/project-memory/references/bugs_template.md": {
+    "mtime": 1790994417.9062688,
+    "seen": 1798506636.254365,
+    "ast_hash": "ce3f5bcb0d26e1d62d783bcf5433e58f",
+    "semantic_hash": ""
+  },
+  ".agent/skills/project-memory/references/decisions_template.md": {
+    "mtime": 1790994417.9062688,
+    "seen": 1798506636.2543666,
+    "ast_hash": "bfc51f6339899e017ad93d3ab4690a5f",
+    "semantic_hash": ""
+  },
+  ".agent/skills/project-memory/references/issues_template.md": {
+    "mtime": 1790994417.9062688,
+    "seen": 1798506636.2543683,
+    "ast_hash": "802cea0e401cf3a0d336ef982efd3832",
+    "semantic_hash": ""
+  },
+  ".agent/skills/project-memory/references/key_facts_template.md": {
+    "mtime": 1790994417.9062688,
+    "seen": 1798506636.2543695,
+    "ast_hash": "62257f7e2ab24ad4ce735874a74ac1d4",
+    "semantic_hash": ""
+  },
+  ".agents/skills/content-experimentation-best-practices/SKILL.md": {
+    "mtime": 1790994417.9062688,
+    "seen": 1798506636.2543712,
+    "ast_hash": "af1b3c906952dda66eb9c2a572fb6353",
+    "semantic_hash": ""
+  },
+  ".agents/skills/content-experimentation-best-practices/references/cms-integration.md": {
+    "mtime": 1790994417.9062688,
+    "seen": 1798506636.2543726,
+    "ast_hash": "1130dfee19bb56cd148fb22351d72e66",
+    "semantic_hash": ""
+  },
+  ".agents/skills/content-experimentation-best-practices/references/common-pitfalls.md": {
+    "mtime": 1790994417.9062688,
+    "seen": 1798506636.254374,
+    "ast_hash": "a9491fdef095d32a678c961dd8968ee2",
+    "semantic_hash": ""
+  },
+  ".agents/skills/content-experimentation-best-practices/references/experiment-design.md": {
+    "mtime": 1790994417.9062688,
+    "seen": 1798506636.2543757,
+    "ast_hash": "a57743ad3b0563bb2aa8ed78ae3686b8",
+    "semantic_hash": ""
+  },
+  ".agents/skills/content-experimentation-best-practices/references/statistical-foundations.md": {
+    "mtime": 1790994417.9062688,
+    "seen": 1798506636.2543771,
+    "ast_hash": "274dbb78c2a4e692c7705eaf693e686e",
+    "semantic_hash": ""
+  },
+  ".agents/skills/content-modeling-best-practices/SKILL.md": {
+    "mtime": 1790994417.9062688,
+    "seen": 1798506636.2543786,
+    "ast_hash": "2a8239fab0ae1cea05004ce178cbb113",
+    "semantic_hash": ""
+  },
+  ".agents/skills/content-modeling-best-practices/references/content-reuse.md": {
+    "mtime": 1790994417.9062688,
+    "seen": 1798506636.25438,
+    "ast_hash": "061053d9666bffa8924a79f611bf33f1",
+    "semantic_hash": ""
+  },
+  ".agents/skills/content-modeling-best-practices/references/reference-vs-embedding.md": {
+    "mtime": 1790994417.9062688,
+    "seen": 1798506636.254382,
+    "ast_hash": "7a4b6b5baef786a289c515875c6e2117",
+    "semantic_hash": ""
+  },
+  ".agents/skills/content-modeling-best-practices/references/separation-of-concerns.md": {
+    "mtime": 1790994417.9062688,
+    "seen": 1798506636.254383,
+    "ast_hash": "ccc1a13a812f007660932ea8c857a066",
+    "semantic_hash": ""
+  },
+  ".agents/skills/content-modeling-best-practices/references/taxonomy-classification.md": {
+    "mtime": 1790994417.9062688,
+    "seen": 1798506636.2543848,
+    "ast_hash": "f94c77352b6029de92bf04e981de0acc",
+    "semantic_hash": ""
+  },
+  ".agents/skills/mastering-typescript/SKILL.md": {
+    "mtime": 1790994417.9540637,
+    "seen": 1798506636.2543862,
+    "ast_hash": "0ea57bc7d2a267e31d326a82b46c2594",
+    "semantic_hash": ""
+  },
+  ".agents/skills/mastering-typescript/references/enterprise-patterns.md": {
+    "mtime": 1790994417.9540637,
+    "seen": 1798506636.2543874,
+    "ast_hash": "f4e744c939131afef0c262e255c286b2",
+    "semantic_hash": ""
+  },
+  ".agents/skills/mastering-typescript/references/generics.md": {
+    "mtime": 1790994417.9540637,
+    "seen": 1798506636.254389,
+    "ast_hash": "9b488589388ec5506f7bde8c9cf681c7",
+    "semantic_hash": ""
+  },
+  ".agents/skills/mastering-typescript/references/nestjs-integration.md": {
+    "mtime": 1790994417.9540637,
+    "seen": 1798506636.2543902,
+    "ast_hash": "fd14080024728c35a74555831a568fc3",
+    "semantic_hash": ""
+  },
+  ".agents/skills/mastering-typescript/references/react-integration.md": {
+    "mtime": 1790994417.9540637,
+    "seen": 1798506636.254392,
+    "ast_hash": "f0fc48eebb5694249b277cd74722193c",
+    "semantic_hash": ""
+  },
+  ".agents/skills/mastering-typescript/references/toolchain.md": {
+    "mtime": 1790994417.9540637,
+    "seen": 1798506636.2543933,
+    "ast_hash": "bbefe55f8906029d8c3c2f8427eff821",
+    "semantic_hash": ""
+  },
+  ".agents/skills/mastering-typescript/references/type-system.md": {
+    "mtime": 1790994417.9540637,
+    "seen": 1798506636.2543948,
+    "ast_hash": "147f95122ccaeee4d12f5da364478347",
+    "semantic_hash": ""
+  },
+  ".agents/skills/portable-text-conversion/SKILL.md": {
+    "mtime": 1790994417.9062688,
+    "seen": 1798506636.2543964,
+    "ast_hash": "17eef3f0dfd92e70c2aa99865da4083b",
+    "semantic_hash": ""
+  },
+  ".agents/skills/portable-text-conversion/rules/html-to-pt.md": {
+    "mtime": 1790994417.9062688,
+    "seen": 1798506636.2543979,
+    "ast_hash": "6e49dbfc686ea07b332d575fe5176867",
+    "semantic_hash": ""
+  },
+  ".agents/skills/portable-text-conversion/rules/manual-construction.md": {
+    "mtime": 1790994417.9062688,
+    "seen": 1798506636.2543995,
+    "ast_hash": "bfe980879bc654fdd2c3eb39b16b6fbe",
+    "semantic_hash": ""
+  },
+  ".agents/skills/portable-text-conversion/rules/markdown-to-pt.md": {
+    "mtime": 1790994417.9062688,
+    "seen": 1798506636.2544007,
+    "ast_hash": "429851e2153953012ce782bf6f042e8d",
+    "semantic_hash": ""
+  },
+  ".agents/skills/portable-text-serialization/SKILL.md": {
+    "mtime": 1790994417.9219875,
+    "seen": 1798506636.2544024,
+    "ast_hash": "f036222551521f58e47d79abf08103c3",
+    "semantic_hash": ""
+  },
+  ".agents/skills/portable-text-serialization/rules/astro.md": {
+    "mtime": 1790994417.9219875,
+    "seen": 1798506636.2544036,
+    "ast_hash": "edaaefa04045225afc43b896a991b5ba",
+    "semantic_hash": ""
+  },
+  ".agents/skills/portable-text-serialization/rules/html.md": {
+    "mtime": 1790994417.9219875,
+    "seen": 1798506636.254405,
+    "ast_hash": "d7bb1bfe906377e2adf0d7d1e8dd7e7b",
+    "semantic_hash": ""
+  },
+  ".agents/skills/portable-text-serialization/rules/markdown.md": {
+    "mtime": 1790994417.9219875,
+    "seen": 1798506636.2544065,
+    "ast_hash": "a899d67738817720d1684b39e7f016e1",
+    "semantic_hash": ""
+  },
+  ".agents/skills/portable-text-serialization/rules/plain-text.md": {
+    "mtime": 1790994417.9219875,
+    "seen": 1798506636.254408,
+    "ast_hash": "5499ee07e1b4e647d737a58b9adfbc27",
+    "semantic_hash": ""
+  },
+  ".agents/skills/portable-text-serialization/rules/react.md": {
+    "mtime": 1790994417.9219875,
+    "seen": 1798506636.2544098,
+    "ast_hash": "2472d5ac43cc44815b26216b3c9e2761",
+    "semantic_hash": ""
+  },
+  ".agents/skills/portable-text-serialization/rules/svelte.md": {
+    "mtime": 1790994417.9219875,
+    "seen": 1798506636.254411,
+    "ast_hash": "69a193c25482db296652a85a1b188a40",
+    "semantic_hash": ""
+  },
+  ".agents/skills/portable-text-serialization/rules/vue.md": {
+    "mtime": 1790994417.9219875,
+    "seen": 1798506636.2544122,
+    "ast_hash": "260fd87041198d25e1cc7d142bd079b9",
+    "semantic_hash": ""
+  },
+  ".agents/skills/project-memory/README.md": {
+    "mtime": 1790994417.9679213,
+    "seen": 1798506636.2544138,
+    "ast_hash": "8e535dbe59cca7e5eaf9109e1ec6171d",
+    "semantic_hash": ""
+  },
+  ".agents/skills/project-memory/SKILL.md": {
+    "mtime": 1790994417.9700284,
+    "seen": 1798506636.254416,
+    "ast_hash": "8372698487579edd91279bc528b83b3c",
+    "semantic_hash": ""
+  },
+  ".agents/skills/project-memory/references/bugs_template.md": {
+    "mtime": 1790994417.9700284,
+    "seen": 1798506636.2544174,
+    "ast_hash": "ce3f5bcb0d26e1d62d783bcf5433e58f",
+    "semantic_hash": ""
+  },
+  ".agents/skills/project-memory/references/decisions_template.md": {
+    "mtime": 1790994417.9700284,
+    "seen": 1798506636.2544188,
+    "ast_hash": "bfc51f6339899e017ad93d3ab4690a5f",
+    "semantic_hash": ""
+  },
+  ".agents/skills/project-memory/references/issues_template.md": {
+    "mtime": 1790994417.9700284,
+    "seen": 1798506636.2544203,
+    "ast_hash": "802cea0e401cf3a0d336ef982efd3832",
+    "semantic_hash": ""
+  },
+  ".agents/skills/project-memory/references/key_facts_template.md": {
+    "mtime": 1790994417.9700284,
+    "seen": 1798506636.2544217,
+    "ast_hash": "62257f7e2ab24ad4ce735874a74ac1d4",
+    "semantic_hash": ""
+  },
+  ".agents/skills/sanity-best-practices/SKILL.md": {
+    "mtime": 1790994417.9219875,
+    "seen": 1798506636.2544234,
+    "ast_hash": "d5f9af9da6fae1678844f439609675c8",
+    "semantic_hash": ""
+  },
+  ".agents/skills/sanity-best-practices/references/angular.md": {
+    "mtime": 1790994417.9219875,
+    "seen": 1798506636.2544246,
+    "ast_hash": "38ded5d289386a99062920b469a9748b",
+    "semantic_hash": ""
+  },
+  ".agents/skills/sanity-best-practices/references/app-sdk.md": {
+    "mtime": 1790994417.9219875,
+    "seen": 1798506636.254426,
+    "ast_hash": "31ecdc81145051a8c0bbf2f49dfbb215",
+    "semantic_hash": ""
+  },
+  ".agents/skills/sanity-best-practices/references/astro.md": {
+    "mtime": 1790994417.9219875,
+    "seen": 1798506636.2544277,
+    "ast_hash": "4c9a39dacb9c06832dacd7ed02551246",
+    "semantic_hash": ""
+  },
+  ".agents/skills/sanity-best-practices/references/blueprints.md": {
+    "mtime": 1790994417.9219875,
+    "seen": 1798506636.254429,
+    "ast_hash": "3861de471603d95bf985d2a307ad3e6a",
+    "semantic_hash": ""
+  },
+  ".agents/skills/sanity-best-practices/references/functions.md": {
+    "mtime": 1790994417.9219875,
+    "seen": 1798506636.2544305,
+    "ast_hash": "3555be07fe6616344123c38365ae1c5f",
+    "semantic_hash": ""
+  },
+  ".agents/skills/sanity-best-practices/references/get-started.md": {
+    "mtime": 1790994417.9219875,
+    "seen": 1798506636.254432,
+    "ast_hash": "7e3bdc2b92d1fa8e59cfe8461acdcb35",
+    "semantic_hash": ""
+  },
+  ".agents/skills/sanity-best-practices/references/groq.md": {
+    "mtime": 1790994417.9219875,
+    "seen": 1798506636.2544334,
+    "ast_hash": "6aec2247cd046b67e3f3e73db3bf501f",
+    "semantic_hash": ""
+  },
+  ".agents/skills/sanity-best-practices/references/hydrogen.md": {
+    "mtime": 1790994417.9219875,
+    "seen": 1798506636.254435,
+    "ast_hash": "1e0a3c40336f0efa9464ebcf2b3f42bb",
+    "semantic_hash": ""
+  },
+  ".agents/skills/sanity-best-practices/references/image.md": {
+    "mtime": 1790994417.9219875,
+    "seen": 1798506636.2544365,
+    "ast_hash": "51c2d815524fc8bc1ba4578639ed8bd0",
+    "semantic_hash": ""
+  },
+  ".agents/skills/sanity-best-practices/references/localization.md": {
+    "mtime": 1790994417.9219875,
+    "seen": 1798506636.254438,
+    "ast_hash": "9e3b07372b436b1a86a41e745feeeb54",
+    "semantic_hash": ""
+  },
+  ".agents/skills/sanity-best-practices/references/migration-html-import.md": {
+    "mtime": 1790994417.9219875,
+    "seen": 1798506636.2544394,
+    "ast_hash": "b592c82e11807513c65317a8800b29cc",
+    "semantic_hash": ""
+  },
+  ".agents/skills/sanity-best-practices/references/migration.md": {
+    "mtime": 1790994417.9219875,
+    "seen": 1798506636.254441,
+    "ast_hash": "e493a1239bf0313392b530bc8c061281",
+    "semantic_hash": ""
+  },
+  ".agents/skills/sanity-best-practices/references/nextjs.md": {
+    "mtime": 1790994417.9219875,
+    "seen": 1798506636.2544422,
+    "ast_hash": "90d2da05b06d0b706e51460a8e660355",
+    "semantic_hash": ""
+  },
+  ".agents/skills/sanity-best-practices/references/nuxt.md": {
+    "mtime": 1790994417.938148,
+    "seen": 1798506636.254444,
+    "ast_hash": "4181dafa74f0e54d9fc87319ca9140b7",
+    "semantic_hash": ""
+  },
+  ".agents/skills/sanity-best-practices/references/page-builder.md": {
+    "mtime": 1790994417.938148,
+    "seen": 1798506636.2544453,
+    "ast_hash": "5fd0ded356eebe25fd9604ac500cb898",
+    "semantic_hash": ""
+  },
+  ".agents/skills/sanity-best-practices/references/portable-text.md": {
+    "mtime": 1790994417.938148,
+    "seen": 1798506636.2544467,
+    "ast_hash": "218fe7ae5aebee4c99434049ecb626b2",
+    "semantic_hash": ""
+  },
+  ".agents/skills/sanity-best-practices/references/project-structure.md": {
+    "mtime": 1790994417.938148,
+    "seen": 1798506636.2544484,
+    "ast_hash": "93b50cd3b68d1b3f76e7690fc8f0115e",
+    "semantic_hash": ""
+  },
+  ".agents/skills/sanity-best-practices/references/remix.md": {
+    "mtime": 1790994417.938148,
+    "seen": 1798506636.2544498,
+    "ast_hash": "2869b90e028a4c7c30d077341ef3d828",
+    "semantic_hash": ""
+  },
+  ".agents/skills/sanity-best-practices/references/schema.md": {
+    "mtime": 1790994417.938148,
+    "seen": 1798506636.2544515,
+    "ast_hash": "3f5fdf3f76d3390a529cb6d7c7cb31b8",
+    "semantic_hash": ""
+  },
+  ".agents/skills/sanity-best-practices/references/seo.md": {
+    "mtime": 1790994417.938148,
+    "seen": 1798506636.254453,
+    "ast_hash": "7f92fba600c9dfa97a044cb1b6488345",
+    "semantic_hash": ""
+  },
+  ".agents/skills/sanity-best-practices/references/studio-structure.md": {
+    "mtime": 1790994417.938148,
+    "seen": 1798506636.2544546,
+    "ast_hash": "cc278f3895e7fc5247c04bef1a26bc3e",
+    "semantic_hash": ""
+  },
+  ".agents/skills/sanity-best-practices/references/svelte.md": {
+    "mtime": 1790994417.938148,
+    "seen": 1798506636.2544558,
+    "ast_hash": "8d995835a155678678aa5078fe59d233",
+    "semantic_hash": ""
+  },
+  ".agents/skills/sanity-best-practices/references/typegen.md": {
+    "mtime": 1790994417.938148,
+    "seen": 1798506636.2544572,
+    "ast_hash": "9f6ad51c4c01a7c547670cc9fcfc840e",
+    "semantic_hash": ""
+  },
+  ".agents/skills/sanity-best-practices/references/visual-editing.md": {
+    "mtime": 1790994417.938148,
+    "seen": 1798506636.254459,
+    "ast_hash": "bf9f7210a6fe062eabb2a48c4d0fe397",
+    "semantic_hash": ""
+  },
+  ".agents/skills/sanity-frontend-architect/SKILL.md": {
+    "mtime": 1790994417.938148,
+    "seen": 1798506636.2544603,
+    "ast_hash": "851aeccd5e74e35a989c76befdb688ac",
+    "semantic_hash": ""
+  },
+  ".agents/skills/sanity-migration/SKILL.md": {
+    "mtime": 1790994417.938148,
+    "seen": 1798506636.2544618,
+    "ast_hash": "f9fd5a9d28251893bae03746a0fc58bb",
+    "semantic_hash": ""
+  },
+  ".agents/skills/sanity-migration/references/aem.md": {
+    "mtime": 1790994417.938148,
+    "seen": 1798506636.2544634,
+    "ast_hash": "5a8fb4a61666254849b353d99c0bf920",
+    "semantic_hash": ""
+  },
+  ".agents/skills/sanity-migration/references/contentful.md": {
+    "mtime": 1790994417.938148,
+    "seen": 1798506636.254465,
+    "ast_hash": "2abc2f5264e9f82117783fb33d954f4f",
+    "semantic_hash": ""
+  },
+  ".agents/skills/sanity-migration/references/drupal.md": {
+    "mtime": 1790994417.938148,
+    "seen": 1798506636.2544663,
+    "ast_hash": "8e0b7d7649cfe257238c2d8ea1922e65",
+    "semantic_hash": ""
+  },
+  ".agents/skills/sanity-migration/references/general.md": {
+    "mtime": 1790994417.938148,
+    "seen": 1798506636.2544677,
+    "ast_hash": "bc511d4be6bd17bf88d353657323078e",
+    "semantic_hash": ""
+  },
+  ".agents/skills/sanity-migration/references/markdown.md": {
+    "mtime": 1790994417.938148,
+    "seen": 1798506636.2544694,
+    "ast_hash": "8d13898ed899366522e701e95a77e84d",
+    "semantic_hash": ""
+  },
+  ".agents/skills/sanity-migration/references/payload.md": {
+    "mtime": 1790994417.938148,
+    "seen": 1798506636.2544708,
+    "ast_hash": "41132366f93cb7e278c9743d186a9531",
+    "semantic_hash": ""
+  },
+  ".agents/skills/sanity-migration/references/strapi.md": {
+    "mtime": 1790994417.938148,
+    "seen": 1798506636.2544723,
+    "ast_hash": "a30b6052ec426f3de03a1975c87ac5ab",
+    "semantic_hash": ""
+  },
+  ".agents/skills/sanity-migration/references/webflow.md": {
+    "mtime": 1790994417.938148,
+    "seen": 1798506636.2544756,
+    "ast_hash": "792ee9ab2816ed19740198d31f8b9c7a",
+    "semantic_hash": ""
+  },
+  ".agents/skills/sanity-migration/references/wordpress.md": {
+    "mtime": 1790994417.938148,
+    "seen": 1798506636.254477,
+    "ast_hash": "e281dce63713ee425d1feda813495310",
+    "semantic_hash": ""
+  },
+  ".agents/skills/sanity-schema-architect/SKILL.md": {
+    "mtime": 1790994417.938148,
+    "seen": 1798506636.2544787,
+    "ast_hash": "4ac4ab09e26bb02e272ec00a18019b96",
+    "semantic_hash": ""
+  },
+  ".agents/skills/seo-aeo-best-practices/SKILL.md": {
+    "mtime": 1790994417.9540637,
+    "seen": 1798506636.2544801,
+    "ast_hash": "42eaf539ea11e480bd06ce93b8586fb0",
+    "semantic_hash": ""
+  },
+  ".agents/skills/seo-aeo-best-practices/references/aeo-considerations.md": {
+    "mtime": 1790994417.9540637,
+    "seen": 1798506636.2544816,
+    "ast_hash": "3ae1c83fca2e3f42fae309b37b0e68e8",
+    "semantic_hash": ""
+  },
+  ".agents/skills/seo-aeo-best-practices/references/eeat-principles.md": {
+    "mtime": 1790994417.9540637,
+    "seen": 1798506636.2544832,
+    "ast_hash": "03b4417d72dc26c47b5e6cd5b1170519",
+    "semantic_hash": ""
+  },
+  ".agents/skills/seo-aeo-best-practices/references/structured-data.md": {
+    "mtime": 1790994417.9540637,
+    "seen": 1798506636.2544844,
+    "ast_hash": "9e2533085fc174c4cacd53e3b580e634",
+    "semantic_hash": ""
+  },
+  ".agents/skills/seo-aeo-best-practices/references/technical-seo.md": {
+    "mtime": 1790994417.9540637,
+    "seen": 1798506636.2544863,
+    "ast_hash": "7e4e51132de7abc230d79c6c27307a95",
+    "semantic_hash": ""
+  },
+  ".claude/skills/mastering-typescript/SKILL.md": {
+    "mtime": 1790994417.9540637,
+    "seen": 1798506636.2544878,
+    "ast_hash": "0ea57bc7d2a267e31d326a82b46c2594",
+    "semantic_hash": ""
+  },
+  ".claude/skills/mastering-typescript/references/enterprise-patterns.md": {
+    "mtime": 1790994417.9540637,
+    "seen": 1798506636.2544894,
+    "ast_hash": "f4e744c939131afef0c262e255c286b2",
+    "semantic_hash": ""
+  },
+  ".claude/skills/mastering-typescript/references/generics.md": {
+    "mtime": 1790994417.9540637,
+    "seen": 1798506636.2544906,
+    "ast_hash": "9b488589388ec5506f7bde8c9cf681c7",
+    "semantic_hash": ""
+  },
+  ".claude/skills/mastering-typescript/references/nestjs-integration.md": {
+    "mtime": 1790994417.9540637,
+    "seen": 1798506636.2544925,
+    "ast_hash": "fd14080024728c35a74555831a568fc3",
+    "semantic_hash": ""
+  },
+  ".claude/skills/mastering-typescript/references/react-integration.md": {
+    "mtime": 1790994417.9540637,
+    "seen": 1798506636.2544937,
+    "ast_hash": "f0fc48eebb5694249b277cd74722193c",
+    "semantic_hash": ""
+  },
+  ".claude/skills/mastering-typescript/references/toolchain.md": {
+    "mtime": 1790994417.9540637,
+    "seen": 1798506636.2544951,
+    "ast_hash": "bbefe55f8906029d8c3c2f8427eff821",
+    "semantic_hash": ""
+  },
+  ".claude/skills/mastering-typescript/references/type-system.md": {
+    "mtime": 1790994417.9540637,
+    "seen": 1798506636.2544968,
+    "ast_hash": "147f95122ccaeee4d12f5da364478347",
+    "semantic_hash": ""
+  },
+  ".claude/skills/project-memory/README.md": {
+    "mtime": 1790994417.9679213,
+    "seen": 1798506636.2544982,
+    "ast_hash": "8e535dbe59cca7e5eaf9109e1ec6171d",
+    "semantic_hash": ""
+  },
+  ".claude/skills/project-memory/SKILL.md": {
+    "mtime": 1790994417.9700284,
+    "seen": 1798506636.2545002,
+    "ast_hash": "8372698487579edd91279bc528b83b3c",
+    "semantic_hash": ""
+  },
+  ".claude/skills/project-memory/references/bugs_template.md": {
+    "mtime": 1790994417.9700284,
+    "seen": 1798506636.2545016,
+    "ast_hash": "ce3f5bcb0d26e1d62d783bcf5433e58f",
+    "semantic_hash": ""
+  },
+  ".claude/skills/project-memory/references/decisions_template.md": {
+    "mtime": 1790994417.9700284,
+    "seen": 1798506636.254503,
+    "ast_hash": "bfc51f6339899e017ad93d3ab4690a5f",
+    "semantic_hash": ""
+  },
+  ".claude/skills/project-memory/references/issues_template.md": {
+    "mtime": 1790994417.9700284,
+    "seen": 1798506636.2545044,
+    "ast_hash": "802cea0e401cf3a0d336ef982efd3832",
+    "semantic_hash": ""
+  },
+  ".claude/skills/project-memory/references/key_facts_template.md": {
+    "mtime": 1790994417.9700284,
+    "seen": 1798506636.2545059,
+    "ast_hash": "62257f7e2ab24ad4ce735874a74ac1d4",
+    "semantic_hash": ""
+  },
+  ".cline/skills/mastering-typescript/SKILL.md": {
+    "mtime": 1790994417.9700284,
+    "seen": 1798506636.2545075,
+    "ast_hash": "0ea57bc7d2a267e31d326a82b46c2594",
+    "semantic_hash": ""
+  },
+  ".cline/skills/mastering-typescript/references/enterprise-patterns.md": {
+    "mtime": 1790994417.9700284,
+    "seen": 1798506636.2545087,
+    "ast_hash": "f4e744c939131afef0c262e255c286b2",
+    "semantic_hash": ""
+  },
+  ".cline/skills/mastering-typescript/references/generics.md": {
+    "mtime": 1790994417.9700284,
+    "seen": 1798506636.2545104,
+    "ast_hash": "9b488589388ec5506f7bde8c9cf681c7",
+    "semantic_hash": ""
+  },
+  ".cline/skills/mastering-typescript/references/nestjs-integration.md": {
+    "mtime": 1790994417.9798856,
+    "seen": 1798506636.2545118,
+    "ast_hash": "fd14080024728c35a74555831a568fc3",
+    "semantic_hash": ""
+  },
+  ".cline/skills/mastering-typescript/references/react-integration.md": {
+    "mtime": 1790994417.9804058,
+    "seen": 1798506636.2545135,
+    "ast_hash": "f0fc48eebb5694249b277cd74722193c",
+    "semantic_hash": ""
+  },
+  ".cline/skills/mastering-typescript/references/toolchain.md": {
+    "mtime": 1790994417.9804058,
+    "seen": 1798506636.2545147,
+    "ast_hash": "bbefe55f8906029d8c3c2f8427eff821",
+    "semantic_hash": ""
+  },
+  ".cline/skills/mastering-typescript/references/type-system.md": {
+    "mtime": 1790994417.9804058,
+    "seen": 1798506636.2545161,
+    "ast_hash": "147f95122ccaeee4d12f5da364478347",
+    "semantic_hash": ""
+  },
+  ".cline/skills/project-memory/README.md": {
+    "mtime": 1790994417.9804058,
+    "seen": 1798506636.2545178,
+    "ast_hash": "8e535dbe59cca7e5eaf9109e1ec6171d",
+    "semantic_hash": ""
+  },
+  ".cline/skills/project-memory/SKILL.md": {
+    "mtime": 1790994417.9843993,
+    "seen": 1798506636.254519,
+    "ast_hash": "8372698487579edd91279bc528b83b3c",
+    "semantic_hash": ""
+  },
+  ".cline/skills/project-memory/references/bugs_template.md": {
+    "mtime": 1790994417.9843993,
+    "seen": 1798506636.2545207,
+    "ast_hash": "ce3f5bcb0d26e1d62d783bcf5433e58f",
+    "semantic_hash": ""
+  },
+  ".cline/skills/project-memory/references/decisions_template.md": {
+    "mtime": 1790994417.986145,
+    "seen": 1798506636.254522,
+    "ast_hash": "bfc51f6339899e017ad93d3ab4690a5f",
+    "semantic_hash": ""
+  },
+  ".cline/skills/project-memory/references/issues_template.md": {
+    "mtime": 1790994417.986145,
+    "seen": 1798506636.2545238,
+    "ast_hash": "802cea0e401cf3a0d336ef982efd3832",
+    "semantic_hash": ""
+  },
+  ".cline/skills/project-memory/references/key_facts_template.md": {
+    "mtime": 1790994417.986145,
+    "seen": 1798506636.2545252,
+    "ast_hash": "62257f7e2ab24ad4ce735874a74ac1d4",
+    "semantic_hash": ""
+  },
+  ".github/copilot-instructions.md": {
+    "mtime": 1795720321.6237347,
+    "seen": 1798506636.254527,
+    "ast_hash": "0dadf99dacfca193fb7d32df1b2204ab",
+    "semantic_hash": ""
+  },
+  ".github/instructions/mermaid.instructions.md": {
+    "mtime": 1795720321.6227343,
+    "seen": 1798506636.2545285,
+    "ast_hash": "19f49f46092fb573bdd29640d98d8e3a",
+    "semantic_hash": ""
+  },
+  ".github/skills/mastering-typescript/SKILL.md": {
+    "mtime": 1790994417.986145,
+    "seen": 1798506636.25453,
+    "ast_hash": "0ea57bc7d2a267e31d326a82b46c2594",
+    "semantic_hash": ""
+  },
+  ".github/skills/mastering-typescript/references/enterprise-patterns.md": {
+    "mtime": 1790994417.986145,
+    "seen": 1798506636.2545316,
+    "ast_hash": "f4e744c939131afef0c262e255c286b2",
+    "semantic_hash": ""
+  },
+  ".github/skills/mastering-typescript/references/generics.md": {
+    "mtime": 1790994417.986145,
+    "seen": 1798506636.254533,
+    "ast_hash": "9b488589388ec5506f7bde8c9cf681c7",
+    "semantic_hash": ""
+  },
+  ".github/skills/mastering-typescript/references/nestjs-integration.md": {
+    "mtime": 1790994417.986145,
+    "seen": 1798506636.2545345,
+    "ast_hash": "fd14080024728c35a74555831a568fc3",
+    "semantic_hash": ""
+  },
+  ".github/skills/mastering-typescript/references/react-integration.md": {
+    "mtime": 1790994417.986145,
+    "seen": 1798506636.254536,
+    "ast_hash": "f0fc48eebb5694249b277cd74722193c",
+    "semantic_hash": ""
+  },
+  ".github/skills/mastering-typescript/references/toolchain.md": {
+    "mtime": 1790994417.986145,
+    "seen": 1798506636.2545376,
+    "ast_hash": "bbefe55f8906029d8c3c2f8427eff821",
+    "semantic_hash": ""
+  },
+  ".github/skills/mastering-typescript/references/type-system.md": {
+    "mtime": 1790994417.986145,
+    "seen": 1798506636.254539,
+    "ast_hash": "147f95122ccaeee4d12f5da364478347",
+    "semantic_hash": ""
+  },
+  ".github/skills/project-memory/README.md": {
+    "mtime": 1790994417.986145,
+    "seen": 1798506636.2545402,
+    "ast_hash": "8e535dbe59cca7e5eaf9109e1ec6171d",
+    "semantic_hash": ""
+  },
+  ".github/skills/project-memory/SKILL.md": {
+    "mtime": 1790994417.986145,
+    "seen": 1798506636.2545419,
+    "ast_hash": "8372698487579edd91279bc528b83b3c",
+    "semantic_hash": ""
+  },
+  ".github/skills/project-memory/references/bugs_template.md": {
+    "mtime": 1790994417.986145,
+    "seen": 1798506636.2545433,
+    "ast_hash": "ce3f5bcb0d26e1d62d783bcf5433e58f",
+    "semantic_hash": ""
+  },
+  ".github/skills/project-memory/references/decisions_template.md": {
+    "mtime": 1790994417.986145,
+    "seen": 1798506636.254545,
+    "ast_hash": "bfc51f6339899e017ad93d3ab4690a5f",
+    "semantic_hash": ""
+  },
+  ".github/skills/project-memory/references/issues_template.md": {
+    "mtime": 1790994417.986145,
+    "seen": 1798506636.2545464,
+    "ast_hash": "802cea0e401cf3a0d336ef982efd3832",
+    "semantic_hash": ""
+  },
+  ".github/skills/project-memory/references/key_facts_template.md": {
+    "mtime": 1790994417.986145,
+    "seen": 1798506636.254548,
+    "ast_hash": "62257f7e2ab24ad4ce735874a74ac1d4",
+    "semantic_hash": ""
+  },
+  "AGENTS.md": {
+    "mtime": 1790994418.0022542,
+    "seen": 1798506636.2545495,
+    "ast_hash": "81a19d3ebd277cd9f6f431f65cc139b2",
+    "semantic_hash": ""
+  },
+  "CLAUDE.md": {
+    "mtime": 1790994418.0022542,
+    "seen": 1798506636.2545507,
+    "ast_hash": "12c201b460c1f0b56e9a40e3b463d2a3",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1790994418.0022542,
+    "seen": 1798506636.2545524,
+    "ast_hash": "19d17cbc20fad28b69858765b4884864",
+    "semantic_hash": ""
+  },
+  "docs/project_notes/bugs.md": {
+    "mtime": 1798507290.7907715,
+    "seen": 1798507450.708674,
+    "ast_hash": "0e33e33e9dd991db087347dfa385bfb1",
+    "semantic_hash": ""
+  },
+  "docs/project_notes/decisions.md": {
+    "mtime": 1798507354.8514738,
+    "seen": 1798507450.7086759,
+    "ast_hash": "4d99fa982c643b8e6947b0e37c2e7f88",
+    "semantic_hash": ""
+  },
+  "docs/project_notes/issues.md": {
+    "mtime": 1790994418.017789,
+    "seen": 1798506636.2545567,
+    "ast_hash": "c14612038018ccdeaac17d5e7eeab201",
+    "semantic_hash": ""
+  },
+  "docs/project_notes/key_facts.md": {
+    "mtime": 1798507288.7326386,
+    "seen": 1798507450.7086794,
+    "ast_hash": "959f5e57628f4632c505843feed7d8f1",
+    "semantic_hash": ""
+  },
+  "library/Index Card Agent Actions & AI Integration Generate, Translate.md": {
+    "mtime": 1790994418.089191,
+    "seen": 1798506636.2545598,
+    "ast_hash": "75de82a463e16c04c541a78adca1917c",
+    "semantic_hash": ""
+  },
+  "library/Index Card Embeddings Indexing & Semantic Search.md": {
+    "mtime": 1790994418.089191,
+    "seen": 1798506636.254561,
+    "ast_hash": "9a3983ed266588a554c82444638b8264",
+    "semantic_hash": ""
+  },
+  "library/Index Card Sanity & LLM Documentation Library.md": {
+    "mtime": 1790994418.089191,
+    "seen": 1798506636.2545629,
+    "ast_hash": "4925ed079971ef3e993975a05d30d902",
+    "semantic_hash": ""
+  },
+  "library/Index Card Sanity Core Concepts & Project Setup.md": {
+    "mtime": 1790994418.089191,
+    "seen": 1798506636.2545645,
+    "ast_hash": "1f05a8daeb10750102c20ece59b8aeb8",
+    "semantic_hash": ""
+  },
+  "library/Index Card Sanity Documentation & Library References.md": {
+    "mtime": 1790994418.089191,
+    "seen": 1798506636.254566,
+    "ast_hash": "a733689d7a5977883bf4535bd329b6b3",
+    "semantic_hash": ""
+  },
+  "library/Index Card Sanity React SDK Hooks & Components.md": {
+    "mtime": 1790994418.089191,
+    "seen": 1798506636.2545674,
+    "ast_hash": "796d43777924cf77a752c52b42ac1868",
+    "semantic_hash": ""
+  },
+  "library/Index Card Unstructured Task File Placeholder.md": {
+    "mtime": 1790994418.089191,
+    "seen": 1798506636.2545688,
+    "ast_hash": "014abad5fe2dedc79dfd74ecc88c55d1",
+    "semantic_hash": ""
+  },
+  "library/Tasks.md": {
+    "mtime": 1790994418.089191,
+    "seen": 1798506636.2545702,
+    "ast_hash": "24462227376174c1bd50ea4ab0ab3be9",
+    "semantic_hash": ""
+  },
+  "library/llms-full.md": {
+    "mtime": 1790994418.137271,
+    "seen": 1798506636.2545717,
+    "ast_hash": "f5b33dea5291e9df24210bdc493bb413",
+    "semantic_hash": ""
+  },
+  "library/llms.md": {
+    "mtime": 1790994418.137271,
+    "seen": 1798506636.2545733,
+    "ast_hash": "a0154f7d1f63ce5d5991cd4f0dd65e5a",
+    "semantic_hash": ""
+  },
+  "public/file.svg": {
+    "mtime": 1790994418.1413076,
+    "seen": 1798506636.2545745,
+    "ast_hash": "d09f95206c3fa0bb9bd9fefabfd0ea71",
+    "semantic_hash": ""
+  },
+  "public/globe.svg": {
+    "mtime": 1790994418.1413076,
+    "seen": 1798506636.2545764,
+    "ast_hash": "2aaafa6a49b6563925fe440891e32717",
+    "semantic_hash": ""
+  },
+  "public/next.svg": {
+    "mtime": 1790994418.1413076,
+    "seen": 1798506636.2545779,
+    "ast_hash": "8e061864f388b47f33a1c3780831193e",
+    "semantic_hash": ""
+  },
+  "public/vercel.svg": {
+    "mtime": 1790994418.1413076,
+    "seen": 1798506636.2545795,
+    "ast_hash": "c0af2f507b369b085b35ef4bbe3bcf1e",
+    "semantic_hash": ""
+  },
+  "public/window.svg": {
+    "mtime": 1790994418.1413076,
+    "seen": 1798506636.254581,
+    "ast_hash": "a2760511c65806022ad20adf74370ff3",
+    "semantic_hash": ""
+  },
+  "package-lock.json": {
+    "mtime": 1798499251.010085,
+    "seen": 1798506636.2545822,
+    "ast_hash": "2a7b7a93ea3bb5e9984563de51447dd9",
+    "semantic_hash": ""
+  }
 }
