@@ -1,7 +1,7 @@
-# Graph Report - C:\Users\manag\Github-repo\sanity-chipsxp  (2026-06-22)
+# Graph Report - C:\Users\manag\Github-repo\sanity-chipsxp  (2026-12-29)
 
 ## Corpus Check
-- 50 files · ~616,341 words
+- 50 files · ~625,881 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary

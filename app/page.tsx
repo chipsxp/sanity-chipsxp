@@ -15,7 +15,7 @@ export async function generateMetadata(): Promise<Metadata> {
     stega: false, // Critical: disable stega for metadata
   });
   // Explicitly type from generated types (sanityFetch inference can degrade to `{}`).
-  const page = data as PAGE_QUERY_RESULT | null;
+  const page = data as PAGE_QUERY_RESULT | undefined;
 
   if (!page) return {};
 
@@ -47,7 +47,7 @@ export default async function HomePage() {
     query: PAGE_QUERY,
     params: { slug: "home" },
   });
-  const page = data as PAGE_QUERY_RESULT | null;
+  const page = data as PAGE_QUERY_RESULT | undefined;
 
   if (!page) {
     return (
