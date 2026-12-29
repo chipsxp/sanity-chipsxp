@@ -13,6 +13,9 @@ const eslintConfig = defineConfig([
     "build/**",
     "next-env.d.ts",
     "sanity.types.ts",
+    // Local tooling / agent plugin directories are not project source code:
+    ".abacusai/**",
+    ".agents/**",
   ]),
   {
     rules: {
